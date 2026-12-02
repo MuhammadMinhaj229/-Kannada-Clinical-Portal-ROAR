@@ -21,11 +21,11 @@ print(f"Loaded master corpus: {len(real_pool)} real words, {len(pseudo_pool)} no
 
 # 2. Practice Demo Items (Preserved)
 demo_items = [
-    {"order": 1, "word": "ಹೀ",   "realpseudo": "pseudo", "type": "pseudo", "pos": "adverb",    "source_word": "ಹಾಗೆ", "block": "practice", "key": "Left"},
+    {"order": 1, "word": "ಹೌ",   "realpseudo": "pseudo", "type": "pseudo", "pos": "noun",      "source_word": "ಹೂ",   "block": "practice", "key": "Left"},
     {"order": 2, "word": "ಹಾಲು", "realpseudo": "real",   "type": "real",   "pos": "noun",      "source_word": "ಹಾಲು", "block": "practice", "key": "Right"},
     {"order": 3, "word": "ನೀರು", "realpseudo": "real",   "type": "real",   "pos": "noun",      "source_word": "ನೀರು", "block": "practice", "key": "Right"},
     {"order": 4, "word": "ಚೃರು", "realpseudo": "pseudo", "type": "pseudo", "pos": "noun",      "source_word": "ಚೂರು", "block": "practice", "key": "Left"},
-    {"order": 5, "word": "ಊಡು",  "realpseudo": "pseudo", "type": "pseudo", "pos": "verb",      "source_word": "ಊದು",  "block": "practice", "key": "Left"}
+    {"order": 5, "word": "ಐಡು",  "realpseudo": "pseudo", "type": "pseudo", "pos": "verb",      "source_word": "ಇಡು",  "block": "practice", "key": "Left"}
 ]
 
 # -------------------------------------------------------------------------

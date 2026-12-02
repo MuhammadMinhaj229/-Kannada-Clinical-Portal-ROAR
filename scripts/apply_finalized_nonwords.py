@@ -1,8 +1,12 @@
 import csv
+import sys
 from pathlib import Path
 from collections import Counter
 
 REPO = Path(r"C:\Users\User\.gemini\antigravity\scratch\roar-word-replica")
+sys.path.insert(0, str(REPO / "scripts"))
+from kannada_phonetics import count_syllables
+
 FINAL_CSV = REPO / "scripts" / "finalized_nonwords_270.csv"
 REAL_CSV = REPO / "realwords.csv"
 
@@ -35,7 +39,7 @@ pos_counts = Counter()
 with open(FINAL_CSV, encoding="utf-8") as f:
     for r in csv.DictReader(f):
         nid = r["Nonword ID"].strip()
-        nw = r["Non-Word edited(final)"].strip()
+        nw = r["NEW Non-Word (2nd layer)"].replace(" ", "").strip()
         method = r["Transformation Method"].strip()
         sw1 = r["Source Word 1"].strip()
         sw2 = r["Source Word 2"].strip()
@@ -47,7 +51,7 @@ with open(FINAL_CSV, encoding="utf-8") as f:
         sw2_syl = r["Source Word 2 Syllables"].strip()
         if sw2_syl == "—":
             sw2_syl = ""
-        nw_syl = r["Non word Syllables edited"].strip()
+        nw_syl = str(count_syllables(nw))
         is_edited = r["edited"].strip().lower() == "true"
 
         if is_edited:
