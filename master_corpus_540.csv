@@ -1,25 +1,34 @@
 word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllables,source_word_1_syllables,source_word_2_syllables,meaning,age_band
+ಆಟವು,real,noun,Original Real Word,,,,2,,,game,2-3 years
+ಈಗಲೂ,real,adverb,Original Real Word,,,,2,,,still,4-5 years
+ಒಣ,real,adjective,Original Real Word,,,,2,,,dry,NA ( savi kannada)
 ಹೂ,real,noun,Original Real Word,,,,1,,,flower,2-3 years
 ಊರು,real,noun,Original Real Word,,,,2,,,town,2-3 years
-ಅಳು,real,verb,Original Real Word,,,,2,,,cry,2-3 years
-ಎಸೆ,real,verb,Original Real Word,,,,2,,,throw,2-3 years
-ಇಡು,real,verb,Original Real Word,,,,2,,,keep,2-3 years
 ಇಳಿ,real,verb,Original Real Word,,,,2,,,get down,2-3 years
 ಊದು,real,verb,Original Real Word,,,,2,,,blow,2-3 years
 ಏರು,real,verb,Original Real Word,,,,2,,,climb,4-5 years
+ಮರಗಳು,real,noun,Original Real Word,,,,2,,,trees,4-5 years
+ಕಸವು,real,noun,Original Real Word,,,,2,,,waste,4-5 years
+ಜನರು,real,noun,Original Real Word,,,,2,,,people,4-5 years
+ರಜವು,real,noun,Original Real Word,,,,2,,,holiday,4-5 years
+ಭಯವಾಗು,real,noun,Original Real Word,,,,2,,,be afraid of,4-5 years
+ವನವು,real,noun,Original Real Word,,,,2,,,forest,6-7 years
+ಸರ,real,noun,Original Real Word,,,,2,,,necklace,NA ( savi kannada)
+ಮಗ,real,noun,Original Real Word,,,,2,,,son,NA ( savi kannada)
+ಹಣ,real,noun,Original Real Word,,,,2,,,money,NA ( savi kannada)
+ರಥ,real,noun,Original Real Word,,,,2,,,chariot,NA ( savi kannada)
 ಹಾಲು,real,noun,Original Real Word,,,,2,,,milk,0-1 year
 ನೀರು,real,noun,Original Real Word,,,,2,,,water,0-1 year
 ಬೇಗ,real,adverb,Original Real Word,,,,2,,,soon,2-3 years
 ಕೈಯು,real,noun,Original Real Word,,,,2,,,hand,2-3 years
 ಚೂರು,real,noun,Original Real Word,,,,2,,,"piece, little",2-3 years
-ಹಾಡು,real,noun,Original Real Word,,,,2,,,song,2-3 years
 ಹುಳು,real,noun,Original Real Word,,,,2,,,insect,2-3 years
-ಮಾತು,real,noun,Original Real Word,,,,2,,,talk,2-3 years
-ಮಗು,real,noun,Original Real Word,,,,2,,,baby,2-3 years
 ಮೀನು,real,noun,Original Real Word,,,,2,,,fish,2-3 years
 ಮೂರು,real,noun,Original Real Word,,,,2,,,three,2-3 years
 ಸಾರು,real,noun,Original Real Word,,,,2,,,rasam,2-3 years
+ಮುರಿ,real,verb,Original Real Word,,,,2,,,break,2-3 years
 ನಡೆ,real,verb,Original Real Word,,,,2,,,move,2-3 years
+ನೋಡು,real,verb,Original Real Word,,,,2,,,look,2-3 years
 ಬೂದು,real,adjective,Original Real Word,,,,2,,,gray,4-5 years
 ಹಾಗೆ,real,adverb,Original Real Word,,,,2,,,in that manner,4-5 years
 ಧೂಳು,real,noun,Original Real Word,,,,2,,,dust,4-5 years
@@ -28,14 +37,10 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಜೇನು,real,noun,Original Real Word,,,,2,,,honey,4-5 years
 ಕಾಡು,real,noun,Original Real Word,,,,2,,,forest,4-5 years
 ಮೇಜು,real,noun,Original Real Word,,,,2,,,table,4-5 years
-ಬಾಗು,real,verb,Original Real Word,,,,2,,,bend,4-5 years
-ಬೀಸು,real,verb,Original Real Word,,,,2,,,flutter,4-5 years
 ಚಾಚು,real,verb,Original Real Word,,,,2,,,extend,4-5 years
 ಕಡಿ,real,verb,Original Real Word,,,,2,,,"bite, cut",4-5 years
 ಕಲಿ,real,verb,Original Real Word,,,,2,,,learn,4-5 years
-ಲಾಗ,real,verb,Original Real Word,,,,2,,,tumble,4-5 years
 ನೆಡು,real,verb,Original Real Word,,,,2,,,plant,4-5 years
-ಸುರಿ,real,verb,Original Real Word,,,,2,,,pour,4-5 years
 ಮೆದು,real,adjective,Original Real Word,,,,2,,,soft,6-7 years
 ಮೋಜು,real,adjective,Original Real Word,,,,2,,,fun,6-7 years
 ಸದಾ,real,adverb,Original Real Word,,,,2,,,always,6-7 years
@@ -49,21 +54,21 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಸವಿ,real,verb,Original Real Word,,,,2,,,taste,6-7 years
 ಎಲ್ಲಿ,real,adverb,Original Real Word,,,,2,,,where,2-3 years
 ಉಪ್ಪು,real,noun,Original Real Word,,,,2,,,salt,2-3 years
+ಇಷ್ಟ,real,verb,Original Real Word,,,,2,,,desire,2-3 years
 ಒಮ್ಮೆ,real,adverb,Original Real Word,,,,2,,,once,4-5 years
 ಇಟ್ಟು,real,verb,Original Real Word,,,,2,,,was kept,4-5 years
-ಅತ್ತು,real,verb,Original Real Word,,,,2,,,cry,4-5 years
+ಔಷಧವು,real,noun,Original Real Word,,,,3,,,medicine,4-5 years
 ಆಮೇಲೆ,real,adverb,Original Real Word,,,,3,,,afterwards,2-3 years
-ಆಟವು,real,noun,Original Real Word,,,,3,,,game,2-3 years
 ಊಟವು,real,noun,Original Real Word,,,,3,,,meal,2-3 years
 ಎಲೆಯು,real,noun,Original Real Word,,,,3,,,leaf,2-3 years
 ಇಲಿಯು,real,noun,Original Real Word,,,,3,,,rat,2-3 years
 ಅಳಿಲು,real,noun,Original Real Word,,,,3,,,squirrel,2-3 years
 ಒಣಗು,real,adjective,Original Real Word,,,,3,,,dry up,4-5 years
-ಈಗಲೂ,real,noun,Original Real Word,,,,3,,,still,4-5 years
-ಆಮೆಯು,real,noun,Original Real Word,,,,3,,,tortoise,4-5 years
+ಆಸೆಯು,real,noun,Original Real Word,,,,3,,,desire,4-5 years
 ಎದೆಯು,real,noun,Original Real Word,,,,3,,,chest,4-5 years
 ಏಣಿಯು,real,noun,Original Real Word,,,,3,,,ladder,4-5 years
-ಅಪಾಯ,real,verb,Original Real Word,,,,3,,,danger,4-5 years
+ತಂದ,real,verb,Original Real Word,,,,2,,,he brought,4-5 years
+ಕಂಡು,real,verb,Original Real Word,,,,2,,,look at,4-5 years
 ಉಳಿದು,real,adjective,Original Real Word,,,,3,,,remaining,6-7 years
 ಆಲವು,real,noun,Original Real Word,,,,3,,,banyan tree,6-7 years
 ಅಡಿಯು,real,noun,Original Real Word,,,,3,,,foot,6-7 years
@@ -77,31 +82,33 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ತಿನ್ನು,real,verb,Original Real Word,,,,2,,,eat,0-1 year
 ಮುದ್ದು,real,adjective,Original Real Word,,,,2,,,dearness,2-3 years
 ತಪ್ಪು,real,adjective,Original Real Word,,,,2,,,error,2-3 years
-ಬಗ್ಗು,real,verb,Original Real Word,,,,2,,,bend,2-3 years
-ಬನ್ನಿ,real,verb,Original Real Word,,,,2,,,(please) come,2-3 years
-ಕಚ್ಚು,real,verb,Original Real Word,,,,2,,,bite,2-3 years
+ಬಿದ್ದು,real,verb,Original Real Word,,,,2,,,having fallen,2-3 years
 ಮಾತ್ರ,real,adverb,Original Real Word,,,,2,,,only,4-5 years
 ಮತ್ತೆ,real,adverb,Original Real Word,,,,2,,,again,4-5 years
 ಬಗ್ಗೆ,real,adverb,Original Real Word,,,,2,,,about,4-5 years
-ಸುಳ್ಳು,real,noun,Original Real Word,,,,2,,,lie,4-5 years
+ಕಷ್ಟ,real,verb,Original Real Word,,,,2,,,difficult,4-5 years
+ಕಿತ್ತು,real,verb,Original Real Word,,,,2,,,pluck,4-5 years
+ಸುಸ್ತು,real,verb,Original Real Word,,,,2,,,fatigue,4-5 years
 ಹುಚ್ಚು,real,adjective,Original Real Word,,,,2,,,madness,6-7 years
 ಕೊಬ್ಬು,real,adjective,Original Real Word,,,,2,,,fat,6-7 years
 ಹಕ್ಕು,real,noun,Original Real Word,,,,2,,,right,8-9 years
+ಸಮಯವು,real,noun,Original Real Word,,,,3,,,time,4-5 years
+ಬಸವನು,real,noun,Original Real Word,,,,3,,,bull,4-5 years
 ಬಿಳಿಯು,real,adjective,Original Real Word,,,,3,,,white color,2-3 years
 ಬಿಸಿಯು,real,adjective,Original Real Word,,,,3,,,hot,2-3 years
 ಸಿಹಿಯು,real,adjective,Original Real Word,,,,3,,,sweet,2-3 years
 ಹಸಿರು,real,adjective,Original Real Word,,,,3,,,green,2-3 years
-ಕೋತಿಯು,real,noun,Original Real Word,,,,3,,,monkey,2-3 years
-ತಾಯಿಯು,real,noun,Original Real Word,,,,3,,,mother,2-3 years
-ಟೋಪಿಯು,real,noun,Original Real Word,,,,3,,,hat,2-3 years
+ಬಾಯಿಯು,real,noun,Original Real Word,,,,3,,,mouth,2-3 years
+ಮುಖವು,real,noun,Original Real Word,,,,3,,,face,2-3 years
 ಬಾಗಿಲು,real,noun,Original Real Word,,,,3,,,door,2-3 years
-ಹೆಸರು,real,noun,Original Real Word,,,,3,,,name,2-3 years
-ಜಾಮೂನು,real,noun,Original Real Word,,,,3,,,a sweet dish,2-3 years
-ಕೂದಲು,real,noun,Original Real Word,,,,3,,,hair,2-3 years
+ಬಿಸಿಲು,real,noun,Original Real Word,,,,3,,,sunlight,2-3 years
+ಮೊಸರು,real,noun,Original Real Word,,,,3,,,curd,2-3 years
+ಹಿಡಿದು,real,verb,Original Real Word,,,,3,,,held,2-3 years
 ಹುಡುಕು,real,verb,Original Real Word,,,,3,,,search,2-3 years
 ತೋರಿಸು,real,verb,Original Real Word,,,,3,,,show,2-3 years
 ಕಿರುಚು,real,verb,Original Real Word,,,,3,,,scream,2-3 years
 ಮಲಗು,real,verb,Original Real Word,,,,3,,,sleep,2-3 years
+ತಿರುಗು,real,verb,Original Real Word,,,,3,,,turn,2-3 years
 ಭಾರವು,real,adjective,Original Real Word,,,,3,,,weight,4-5 years
 ಹೊಸತು,real,adjective,Original Real Word,,,,3,,,new,4-5 years
 ಜಾಣನು,real,adjective,Original Real Word,,,,3,,,intelligent one,4-5 years
@@ -110,14 +117,12 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಹೇಗಿವೆ,real,adverb,Original Real Word,,,,3,,,how are they,4-5 years
 ಜೋರಾಗಿ,real,adverb,Original Real Word,,,,3,,,forcefully,4-5 years
 ಸಾಲಾಗಿ,real,adverb,Original Real Word,,,,3,,,in a line,4-5 years
-ಬೇಳೆಯು,real,noun,Original Real Word,,,,3,,,lentil,4-5 years
-ಜಾಗವು,real,noun,Original Real Word,,,,3,,,place,4-5 years
-ಕಾಯಿಯು,real,noun,Original Real Word,,,,3,,,unripe fruit,4-5 years
-ರಾಣಿಯು,real,noun,Original Real Word,,,,3,,,the queen,4-5 years
-ಬೆರೆಸು,real,verb,Original Real Word,,,,3,,,blend,4-5 years
+ಗೆರೆಯು,real,noun,Original Real Word,,,,3,,,line,4-5 years
+ನಗೆಯು,real,noun,Original Real Word,,,,3,,,laugh,4-5 years
+ನೆರಳು,real,noun,Original Real Word,,,,3,,,shade,4-5 years
 ಧರಿಸು,real,verb,Original Real Word,,,,3,,,wear,4-5 years
-ಹೊರಟು,real,verb,Original Real Word,,,,3,,,set out,4-5 years
-ಕೂಡಿಸು,real,verb,Original Real Word,,,,3,,,add,4-5 years
+ಸರಿಸು,real,verb,Original Real Word,,,,3,,,move,4-5 years
+ಗದರು,real,verb,Original Real Word,,,,3,,,shout,4-5 years
 ಹಳತು,real,adjective,Original Real Word,,,,3,,,old,6-7 years
 ಹಿತವು,real,adjective,Original Real Word,,,,3,,,good,6-7 years
 ಲೋಹವು,real,adjective,Original Real Word,,,,3,,,metal,6-7 years
@@ -127,17 +132,12 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಸಮನೆ,real,adverb,Original Real Word,,,,3,,,equally,6-7 years
 ಬೋಳಾಗಿ,real,adverb,Original Real Word,,,,3,,,became bald,6-7 years
 ಹೀಗಾಗಿ,real,adverb,Original Real Word,,,,3,,,so,6-7 years
-ಚಡಿಯು,real,noun,Original Real Word,,,,3,,,stick,6-7 years
-ಜೋಡಿಯು,real,noun,Original Real Word,,,,3,,,pair,6-7 years
-ಕಾಕನು,real,noun,Original Real Word,,,,3,,,"uncle, crow",6-7 years
-ನೆರೆಯು,real,noun,Original Real Word,,,,3,,,flood,6-7 years
+ಮೌನವು,real,noun,Original Real Word,,,,3,,,silence,6-7 years
+ರಾಗವು,real,noun,Original Real Word,,,,3,,,tune,6-7 years
+ಸುಳಿವು,real,noun,Original Real Word,,,,3,,,clue,6-7 years
 ಬಯಸು,real,verb,Original Real Word,,,,3,,,wish,6-7 years
-ಭಾವಿಸು,real,verb,Original Real Word,,,,3,,,think,6-7 years
 ಧಾವಿಸು,real,verb,Original Real Word,,,,3,,,rush,6-7 years
-ಧುಮುಕು,real,verb,Original Real Word,,,,3,,,dive,6-7 years
-ದೊರಕು,real,verb,Original Real Word,,,,3,,,get,6-7 years
 ಕೆದರು,real,verb,Original Real Word,,,,3,,,scatter,6-7 years
-ಸವಾರಿ,real,verb,Original Real Word,,,,3,,,ride,6-7 years
 ದೋಷವು,real,noun,Original Real Word,,,,3,,,flaw,8-9 years
 ಬಿಳಿಚು,real,verb,Original Real Word,,,,3,,,become pale,8-9 years
 ಅಮ್ಮನು,real,noun,Original Real Word,,,,3,,,mother,0-1 year
@@ -149,7 +149,6 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಓಡುತ್ತಾ,real,verb,Original Real Word,,,,3,,,by running,2-3 years
 ಒದ್ದೆಯು,real,adjective,Original Real Word,,,,3,,,wet,4-5 years
 ಉದ್ದವು,real,adjective,Original Real Word,,,,3,,,tall,4-5 years
-ಅತ್ತೆಯು,real,noun,Original Real Word,,,,3,,,mother in law,4-5 years
 ಆಡುತ್ತಾ,real,verb,Original Real Word,,,,3,,,playing,4-5 years
 ಏಳುತ್ತಾ,real,verb,Original Real Word,,,,3,,,getting up,4-5 years
 ಇರುತ್ತಾ,real,verb,Original Real Word,,,,3,,,being,4-5 years
@@ -157,31 +156,32 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಇಲ್ಲೇನು,real,adverb,Original Real Word,,,,3,,,what's here,6-7 years
 ಉಣ್ಣೆಯು,real,noun,Original Real Word,,,,3,,,wool,6-7 years
 ಅಟ್ಟಿಸು,real,verb,Original Real Word,,,,3,,,chase,6-7 years
+ಎಂದಿಗೂ,real,adverb,Original Real Word,,,,3,,,always,6-7 years
+ಅವಸರದಿಂದ,real,noun,Original Real Word,,,,4,,,hurriedly,6-7 years
 ಆಕಾಶವು,real,noun,Original Real Word,,,,4,,,sky,2-3 years
-ಆಟಿಕೆಯು,real,noun,Original Real Word,,,,4,,,toy,2-3 years
+ಆಹಾರವು,real,noun,Original Real Word,,,,4,,,food,4-5 years
 ಉರುಳಾಡು,real,verb,Original Real Word,,,,4,,,roll over,4-5 years
 ಏಕಿರುವೆ,real,adverb,Original Real Word,,,,4,,,why are you here,6-7 years
-ಅಲುಗಿಸು,real,verb,Original Real Word,,,,4,,,shake,6-7 years
-ಸುಮ್ಮನೆ,real,adverb,Original Real Word,,,,3,,,causelessly,2-3 years
+ಪಾತ್ರೆಯು,real,noun,Original Real Word,,,,3,,,vessel,2-3 years
+ಸ್ನಾನವು,real,noun,Original Real Word,,,,3,,,bath,2-3 years
 ದುಷ್ಟನು,real,adjective,Original Real Word,,,,3,,,wicked,6-7 years
-ಹೆಮ್ಮೆಯು,real,adjective,Original Real Word,,,,3,,,pride,6-7 years
-ಮುಖ್ಯವು,real,adjective,Original Real Word,,,,3,,,important,6-7 years
 ಶುಭ್ರವು,real,adjective,Original Real Word,,,,3,,,clean,6-7 years
-ಹಾಗೆಲ್ಲಾ,real,adverb,Original Real Word,,,,3,,,like all that,6-7 years
-ಪೆಚ್ಚಾಗಿ,real,adverb,Original Real Word,,,,3,,,become dull,6-7 years
-ಥಟ್ಟನೆ,real,adverb,Original Real Word,,,,3,,,immediately,6-7 years
+ಕ್ರಮವು,real,noun,Original Real Word,,,,3,,,procedure,6-7 years
+ರಾಜ್ಯವು,real,noun,Original Real Word,,,,3,,,state,6-7 years
+ಗ್ರಹಿಸು,real,verb,Original Real Word,,,,3,,,comprehend,6-7 years
+ಪ್ರಯಾಣ,real,verb,Original Real Word,,,,3,,,travel,6-7 years
 ಕಾವ್ಯವು,real,noun,Original Real Word,,,,3,,,poem,8-9 years
 ನೇಯ್ಗೆಯು,real,noun,Original Real Word,,,,3,,,weaving,8-9 years
 ಉಜ್ಜುತ್ತಾ,real,verb,Original Real Word,,,,3,,,rubbing,4-5 years
 ಒಪ್ಪುತ್ತಾ,real,verb,Original Real Word,,,,3,,,by agreeing,6-7 years
+ಬೆಂಕಿಯು,real,noun,Original Real Word,,,,3,,,fire,2-3 years
 ಗಂಟಲು,real,noun,Original Real Word,,,,3,,,throat,2-3 years
-ಗೊಂಬೆಯು,real,noun,Original Real Word,,,,3,,,doll,2-3 years
-ಸೊಂಡಿಲು,real,noun,Original Real Word,,,,3,,,trunk,2-3 years
-ಕುಂಟನು,real,adjective,Original Real Word,,,,3,,,cripple,4-5 years
+ಸಿಂಹವು,real,noun,Original Real Word,,,,3,,,lion,2-3 years
+ಚಂದವು,real,adjective,Original Real Word,,,,3,,,beautiful,4-5 years
 ಖಂಡಿತ,real,adverb,Original Real Word,,,,3,,,definitely,4-5 years
 ತಂಪಾಗಿ,real,adverb,Original Real Word,,,,3,,,being cool,4-5 years
 ಮೂರ್ಖನು,real,adjective,Original Real Word,,,,3,,,idiot,6-7 years
-ಘರ್ಜನೆ,real,verb,Original Real Word,,,,3,,,roar,6-7 years
+ಚರ್ಚಿಸು,real,verb,Original Real Word,,,,3,,,discuss,6-7 years
 ಕಣಜವು,real,noun,Original Real Word,,,,4,,,place to store grains,8-9 years
 ಹಿರಿಮೆಯು,real,noun,Original Real Word,,,,4,,,greatness,8-9 years
 ನಮೂನೆಯು,real,noun,Original Real Word,,,,4,,,sample,8-9 years
@@ -191,17 +191,17 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಕಬಳಿಸು,real,verb,Original Real Word,,,,4,,,swallow,8-9 years
 ದ್ರಾಕ್ಷಿಯು,real,noun,Original Real Word,,,,3,,,grape,2-3 years
 ಎತ್ತರವು,real,adjective,Original Real Word,,,,4,,,tall,4-5 years
-ಒಳ್ಳೆಯದು,real,adjective,Original Real Word,,,,4,,,good thing,4-5 years
-ಈಜಾಡುತ್ತಾ,real,verb,Original Real Word,,,,4,,,swimming,4-5 years
 ಉತ್ತಮವು,real,adjective,Original Real Word,,,,4,,,good,6-7 years
-ಆರಿಸುತ್ತಾ,real,verb,Original Real Word,,,,4,,,opting,6-7 years
-ಅಗೆಯುತ್ತಾ,real,verb,Original Real Word,,,,4,,,digging,6-7 years
+ದೃಶ್ಯವು,real,noun,Original Real Word,,,,3,,,view,6-7 years
+ಉತ್ಸವವು,real,noun,Original Real Word,,,,4,,,festival,6-7 years
+ವ್ಯಕ್ತಿಯು,real,noun,Original Real Word,,,,3,,,person,6-7 years
+ಸೃಷ್ಟಿಸು,real,verb,Original Real Word,,,,3,,,produce,6-7 years
 ಉದುರುತ್ತಾ,real,verb,Original Real Word,,,,4,,,shedding,6-7 years
 ಆಹ್ವಾನವು,real,noun,Original Real Word,,,,4,,,invitation,8-9 years
 ಉದ್ಗರಿಸು,real,verb,Original Real Word,,,,4,,,say,8-9 years
 ಸ್ವಲ್ಪವು,real,adjective,Original Real Word,,,,3,,,a little,4-5 years
-ತಿದ್ದುತ್ತಾ,real,verb,Original Real Word,,,,3,,,correcting,4-5 years
 ಶ್ರೇಷ್ಠವು,real,adjective,Original Real Word,,,,3,,,excellent,6-7 years
+ಪ್ರಶ್ನಿಸು,real,verb,Original Real Word,,,,3,,,to question,6-7 years
 ಚಂದ್ರನು,real,noun,Original Real Word,,,,3,,,moon,2-3 years
 ಅಂಗಳವು,real,noun,Original Real Word,,,,4,,,frontyard,4-5 years
 ಆನಂದಿಸು,real,verb,Original Real Word,,,,4,,,enjoy,6-7 years
@@ -215,47 +215,47 @@ word,realpseudo,pos,rule_logic,source_word,source_word_2,transformation,syllable
 ಉಸಿರಾಟವು,real,noun,Original Real Word,,,,5,,,breathing,6-7 years
 ವಿಜ್ಞಾನಿಯು,real,noun,Original Real Word,,,,4,,,scientist,6-7 years
 ಅನುಭವಿಸು,real,verb,Original Real Word,,,,5,,,experience,6-7 years
-ಪರೀಕ್ಷಿಸು,real,verb,Original Real Word,,,,4,,,examine,4-5 years
+ಪರೀಕ್ಷಿಸು,real,verb,Original Real Word,,,,4,,,examine,6-7 years
 ಪುಸ್ತಕವು,real,noun,Original Real Word,,,,4,,,book,2-3 years
-ಸಕ್ಕರೆಯು,real,noun,Original Real Word,,,,4,,,sugar,2-3 years
 ಬರೆಯುತ್ತಾ,real,verb,Original Real Word,,,,4,,,writing,2-3 years
 ಮಾತಾಡುತ್ತಾ,real,verb,Original Real Word,,,,4,,,speaking,2-3 years
-ಚಿಕ್ಕದಾಗಿ,real,adverb,Original Real Word,,,,4,,,being small,4-5 years
-ದೊಡ್ಡದಾಗಿ,real,adverb,Original Real Word,,,,4,,,being big,4-5 years
 ಗಟ್ಟಿಯಾಗಿ,real,adverb,Original Real Word,,,,4,,,hardly,4-5 years
-ಜಿಗಿಯುತ್ತಾ,real,verb,Original Real Word,,,,4,,,jumping,4-5 years
-ಕಟ್ಟಿಹಾಕು,real,verb,Original Real Word,,,,4,,,tie it up,4-5 years
-ಹುಣ್ಣಿಮೆಯು,real,adjective,Original Real Word,,,,4,,,fullmoon,6-7 years
-ದಯವಿಟ್ಟು,real,adverb,Original Real Word,,,,4,,,please,6-7 years
-ದೇಶಕ್ಕಾಗಿ,real,adverb,Original Real Word,,,,4,,,for the nation,6-7 years
+ಆಸ್ಪತ್ರೆಯು,real,noun,Original Real Word,,,,4,,,hospital,4-5 years
+ಚಿತ್ರಗಳು,real,noun,Original Real Word,,,,4,,,pictures,4-5 years
+ಸ್ನೇಹಿತರು,real,noun,Original Real Word,,,,4,,,friends (male/female),4-5 years
+ವಿಚಿತ್ರವು,real,adjective,Original Real Word,,,,4,,,odd,6-7 years
+ಪಶ್ಚಿಮವು,real,noun,Original Real Word,,,,4,,,west,6-7 years
+ಪತ್ರಿಕೆಯು,real,noun,Original Real Word,,,,4,,,newspaper,6-7 years
+ಪ್ರಜೆಗಳು,real,noun,Original Real Word,,,,4,,,citizens,6-7 years
+ವಾಕ್ಯಗಳು,real,noun,Original Real Word,,,,4,,,sentences,6-7 years
 ವಿಸ್ಮಯವು,real,adjective,Original Real Word,,,,4,,,wonder,8-9 years
 ದಾಟಿಯಲ್ಲೂ,real,noun,Original Real Word,,,,4,,,in that manner also,8-9 years
-ಜಿಗುಪ್ಸೆಯು,real,noun,Original Real Word,,,,4,,,disgust,8-9 years
 ಕಲ್ಮಶವು,real,noun,Original Real Word,,,,4,,,dirt,8-9 years
+ಜಿಗುಪ್ಸೆಯು,real,noun,Original Real Word,,,,4,,,disgust,8-9 years
 ಕಲ್ಪನೆಯು,real,noun,Original Real Word,,,,4,,,thought,8-9 years
+ಸತ್ಕರಿಸು,real,verb,Original Real Word,,,,4,,,treat,8-9 years
 ಮಸೆಯುತ್ತಾ,real,verb,Original Real Word,,,,4,,,sharpening,8-9 years
 ನಶಿಸುತ್ತಾ,real,verb,Original Real Word,,,,4,,,by destroying,8-9 years
-ಸತ್ಕರಿಸು,real,verb,Original Real Word,,,,4,,,treat,8-9 years
 ಎತ್ತಿಕೊಳ್ಳು,real,verb,Original Real Word,,,,4,,,lift,2-3 years
 ಎಬ್ಬಿಸುತ್ತಾ,real,verb,Original Real Word,,,,4,,,waking up,4-5 years
 ಅಚ್ಚುಮೆಚ್ಚು,real,adjective,Original Real Word,,,,4,,,beloved,6-7 years
+ಬೆರಳುಗಳು,real,noun,Original Real Word,,,,5,,,fingers,2-3 years
 ಗಾಳಿಪಟವು,real,noun,Original Real Word,,,,5,,,kite,2-3 years
 ಅಕಸ್ಮಾತಾಗಿ,real,adverb,Original Real Word,,,,5,,,unexpectedly,6-7 years
-ತಬ್ಬಿಬ್ಬಾಗಿ,real,adverb,Original Real Word,,,,4,,,confused,8-9 years
 ಸ್ಥಾಪಿಸುತ್ತಾ,real,verb,Original Real Word,,,,4,,,establishing,8-9 years
 ಅವಲಂಭಿಸು,real,verb,Original Real Word,,,,5,,,depend upon,8-9 years
-ಕಳುಹಿಸುತ್ತಾ,real,verb,Original Real Word,,,,5,,,sending,4-5 years
-ನೆನಪಿಸುತ್ತಾ,real,verb,Original Real Word,,,,5,,,recalling,4-5 years
+ಒಣದ್ರಾಕ್ಷಿಯು,real,noun,Original Real Word,,,,5,,,raisin,4-5 years
 ಪ್ರಾಥಮಿಕವು,real,noun,Original Real Word,,,,5,,,primary,6-7 years
-ಅಪ್ಪಳಿಸುತ್ತಾ,real,verb,Original Real Word,,,,5,,,banging,6-7 years
+ವ್ಯಾಪಾರಿಗಳು,real,noun,Original Real Word,,,,5,,,traders,6-7 years
+ವಿಚಾರಿಸುತ್ತಾ,real,verb,Original Real Word,,,,5,,,enquiring,6-7 years
 ಉದ್ದೇಶಿಸುತ್ತಾ,real,verb,Original Real Word,,,,5,,,contemplating,8-9 years
-ತರಕಾರಿಗಳು,real,noun,Original Real Word,,,,6,,,vegetables,4-5 years
-ಆರೋಗ್ಯಕರವು,real,adjective,Original Real Word,,,,6,,,healthy,6-7 years
-ಕಟ್ಟುನಿಟ್ಟಾಗಿ,real,adverb,Original Real Word,,,,5,,,strictly,8-9 years
+ರಾಜಕುಮಾರಿಯು,real,noun,Original Real Word,,,,6,,,the princess,4-5 years
+ನಕ್ಷತ್ರಗಳು,real,noun,Original Real Word,,,,5,,,stars,4-5 years
+ನಿಶ್ಯಬ್ಧವಾಗಿ,real,adverb,Original Real Word,,,,5,,,calmly,6-7 years
 ಪ್ರತಿಧ್ವನಿಯು,real,noun,Original Real Word,,,,5,,,echo,8-9 years
-ಅವಸರದಿಂದ,real,adverb,Original Real Word,,,,6,,,hurriedly,6-7 years
+ಸಿಟ್ಟಿನಿಂದಲೇ,real,adverb,Original Real Word,,,,5,,,with anger,6-7 years
 ಯುದ್ಧಕಾಲಿನವು,real,noun,Original Real Word,,,,6,,,war duration,8-9 years
-ಅರಚಿಕೊಳ್ಳುತ್ತಾ,real,verb,Original Real Word,,,,6,,,screaming loudly,6-7 years
+ಬೈರಾಗಿಯೊಬ್ಬನು,real,noun,Original Real Word,,,,6,,,a monk,8-9 years
 ಭರವಸೆಯಿಂದ,real,adverb,Original Real Word,,,,6,,,with confidence,8-9 years
 ಮುಜುಗರದಿಂದ,real,adverb,Original Real Word,,,,6,,,with hesitation,8-9 years
 ನಿಯಂತ್ರಿಸುತ್ತಾ,real,verb,Original Real Word,,,,5,,,regulating,8-9 years

@@ -1,91 +1,91 @@
 trial_number,word,type,realpseudo,pos,source_word,rule_logic,syllables,expected_key,arrow_color,meaning
-1,ಆದೇಶ,real,real,verb,,Original Real Word,3,Right,Blue,order
-2,ದಾಟಿಯಲ್ಲೂ,real,real,noun,,Original Real Word,4,Right,Blue,in that manner also
-3,ಧಾವಿಸು,real,real,verb,,Original Real Word,3,Right,Blue,rush
-4,ಖಾಯಿಯು,pseudo,pseudo,noun,ಕಾಯಿಯು,Logic 1: Consonant Replacement,3,Left,Red,
-5,ಎಜ್ಜುತ್ತಾ,pseudo,pseudo,verb,ಉಜ್ಜುತ್ತಾ,Logic 2: Vowel Replacement,3,Left,Red,
-6,ಕಿಲ್ಪನೊಯು,pseudo,pseudo,noun,ಕಲ್ಪನೆಯು,Logic 2: Vowel Replacement,4,Left,Red,
-7,ಹುಡುಕು,real,real,verb,,Original Real Word,3,Right,Blue,search
-8,ಐಮ್ಮನು,pseudo,pseudo,noun,ಅಮ್ಮನು,Logic 2: Vowel Replacement,3,Left,Red,
-9,ಲ್ಲುಡುತ್ತಾಖವಡೆ,pseudo,pseudo,verb,ನಾಡಿಯಲ್ಲಿಡುತ್ತಾ,Logic 3: Affix Splicing,6,Left,Red,
-10,ಚಡಿಯು,real,real,noun,,Original Real Word,3,Right,Blue,stick
-11,ಕಬಳಿಸು,real,real,verb,,Original Real Word,4,Right,Blue,swallow
-12,ನೇಯ್ಗೆಜು,pseudo,pseudo,noun,ನೇಯ್ಗೆಯು,Logic 1: Consonant Replacement,3,Left,Red,
-13,ಜ್ಜೆತ್ತಾಖುಂ,pseudo,pseudo,verb,ಉಜ್ಜುತ್ತಾ,Logic 3: Affix Splicing,3,Left,Red,
-14,ಲೋಸವು,pseudo,pseudo,adjective,ಲೋಹವು,Logic 1: Consonant Replacement,3,Left,Red,
-15,ಬೀಸು,real,real,verb,,Original Real Word,2,Right,Blue,flutter
-16,ಟಿಲುಹೊಂ,pseudo,pseudo,noun,ಗಂಟಲು,Logic 3: Affix Splicing,3,Left,Red,
-17,ಇಟ್ಟು,real,real,verb,,Original Real Word,2,Right,Blue,was kept
-18,ಒದ್ದೆಕು,pseudo,pseudo,adjective,ಒದ್ದೆಯು,Logic 1: Consonant Replacement,3,Left,Red,
-19,ಭಾವಿಸು,real,real,verb,,Original Real Word,3,Right,Blue,think
-20,ಹಿಪಿಮೆಯು,pseudo,pseudo,noun,ಹಿರಿಮೆಯು,Logic 1: Consonant Replacement,4,Left,Red,
-21,ಕೃಡಿ,pseudo,pseudo,verb,ಕಡಿ,Logic 2: Vowel Replacement,2,Left,Red,
-22,ಉಳಿದು,real,real,adjective,,Original Real Word,3,Right,Blue,remaining
-23,ಖಿರುಚು,pseudo,pseudo,verb,ಕಿರುಚು,Logic 1: Consonant Replacement,3,Left,Red,
-24,ಆಟಿಕೆಯು,real,real,noun,,Original Real Word,4,Right,Blue,toy
-25,ಪುಸುತ್ತಾಫ್ಪಳಿ,pseudo,pseudo,verb,ನೆನಪಿಸುತ್ತಾ,Logic 3: Affix Splicing,5,Left,Red,
-26,ಹೊಸ್ಮಾಸು,pseudo,pseudo,adjective,ಹೊಸತು,Logic 4: Prefix Shift,3,Left,Red,
-27,ಸಂಡಿಲು,pseudo,pseudo,noun,ಸೊಂಡಿಲು,Logic 2: Vowel Replacement,3,Left,Red,
-28,ನಿಯಂತ್ರಿಸುತ್ತಾ,real,real,verb,,Original Real Word,5,Right,Blue,regulating
-29,ಓದ್ದವು,pseudo,pseudo,adjective,ಉದ್ದವು,Logic 2: Vowel Replacement,3,Left,Red,
-30,ಸರಿಪಡಿಸಿಕೊಳ್ಳುತ್ತಾ,real,real,verb,,Original Real Word,8,Right,Blue,repairing
-31,ಸಾಲಾಗಿ,real,real,adverb,,Original Real Word,3,Right,Blue,in a line
-32,ಧೀಫ್ತನು,pseudo,pseudo,verb,ಧಾವಿಸು,Logic 4: Prefix Shift,3,Left,Red,
-33,ಬೂದು,real,real,adjective,,Original Real Word,2,Right,Blue,gray
-34,ಫೆಕ್ಕು,pseudo,pseudo,noun,ಬೆಕ್ಕು,Logic 1: Consonant Replacement,2,Left,Red,
-35,ಸಾಗು,real,real,verb,,Original Real Word,2,Right,Blue,move
-36,ಗಾಳಿಪಟವು,real,real,noun,,Original Real Word,5,Right,Blue,kite
-37,ಅರಿವು,real,real,verb,,Original Real Word,3,Right,Blue,aware
-38,ಕ್ವಲ್ಪವು,pseudo,pseudo,adjective,ಸ್ವಲ್ಪವು,Logic 1: Consonant Replacement,3,Left,Red,
-39,ಏರು,real,real,verb,,Original Real Word,2,Right,Blue,climb
-40,ತಬ್ಬಿಬ್ಬಾಗಿ,real,real,adverb,,Original Real Word,4,Right,Blue,confused
-41,ಈನ್ಮನು,pseudo,pseudo,verb,ಆದೇಶ,Logic 4: Prefix Shift,3,Left,Red,
-42,ಹುಚ್ಚು,real,real,adjective,,Original Real Word,2,Right,Blue,madness
-43,ಘರ್ಜನೆ,real,real,verb,,Original Real Word,3,Right,Blue,roar
-44,ಈಗಲೂ,real,real,noun,,Original Real Word,3,Right,Blue,still
-45,ಎದೀರುತ್ತಾ,pseudo,pseudo,verb,ಉದುರುತ್ತಾ,Logic 2: Vowel Replacement,4,Left,Red,
-46,ಚೃರು,pseudo,pseudo,noun,ಚೂರು,Logic 2: Vowel Replacement,2,Left,Red,
-47,ಇಚ್ಚುಖ್ಕಾಗಿ,pseudo,pseudo,adjective,ಅಚ್ಚುಮೆಚ್ಚು,Logic 4: Prefix Shift,4,Left,Red,
-48,ಬನ್ನಿ,real,real,verb,,Original Real Word,2,Right,Blue,(please) come
-49,ತ್ತೊಯುಗು,pseudo,pseudo,noun,ಅತ್ತೆಯು,Logic 3: Affix Splicing,3,Left,Red,
+1,ಊಟವು,real,real,noun,,Original Real Word,3,Right,Blue,meal
+2,ಸಾಗು,real,real,verb,,Original Real Word,2,Right,Blue,move
+3,ತ್ತೊಯುಗು,pseudo,pseudo,noun,ಅತ್ತೆಯು,Logic 3: Affix Splicing,3,Left,Red,
+4,ಮುಡಿ,real,real,verb,,Original Real Word,2,Right,Blue,wear flower on head
+5,ಸುಳಿವು,real,real,noun,,Original Real Word,3,Right,Blue,clue
+6,ಏರು,real,real,verb,,Original Real Word,2,Right,Blue,climb
+7,ನೇಯ್ಗೆಜು,pseudo,pseudo,noun,ನೇಯ್ಗೆಯು,Logic 1: Consonant Replacement,3,Left,Red,
+8,ಪುಸುತ್ತಾಫ್ಪಳಿ,pseudo,pseudo,verb,ನೆನಪಿಸುತ್ತಾ,Logic 3: Affix Splicing,5,Left,Red,
+9,ಕಿಲ್ಪನೊಯು,pseudo,pseudo,noun,ಕಲ್ಪನೆಯು,Logic 2: Vowel Replacement,4,Left,Red,
+10,ಭಾರವು,real,real,adjective,,Original Real Word,3,Right,Blue,weight
+11,ಎಜ್ಜುತ್ತಾ,pseudo,pseudo,verb,ಉಜ್ಜುತ್ತಾ,Logic 2: Vowel Replacement,3,Left,Red,
+12,ಜಾಗೃವು,pseudo,pseudo,noun,ಜಾಗವು,Logic 2: Vowel Replacement,3,Left,Red,
+13,ಪ್ರಯಾಣ,real,real,verb,,Original Real Word,3,Right,Blue,travel
+14,ಆಸೆಯು,real,real,noun,,Original Real Word,3,Right,Blue,desire
+15,ಲ್ಲುಡುತ್ತಾಖವಡೆ,pseudo,pseudo,verb,ನಾಡಿಯಲ್ಲಿಡುತ್ತಾ,Logic 3: Affix Splicing,6,Left,Red,
+16,ಈರೋಗ್ಯಹೆಯಿಂದ,pseudo,pseudo,adjective,ಆರೋಗ್ಯಕರವು,Logic 4: Prefix Shift,6,Left,Red,
+17,ಕೃಡಿ,pseudo,pseudo,verb,ಕಡಿ,Logic 2: Vowel Replacement,2,Left,Red,
+18,ಬೆರಳುಗಳು,real,real,noun,,Original Real Word,5,Right,Blue,fingers
+19,ಖಿರುಚು,pseudo,pseudo,verb,ಕಿರುಚು,Logic 1: Consonant Replacement,3,Left,Red,
+20,ಊರು,real,real,noun,,Original Real Word,2,Right,Blue,town
+21,ಓದ್ದವು,pseudo,pseudo,adjective,ಉದ್ದವು,Logic 2: Vowel Replacement,3,Left,Red,
+22,ಬಾಯಿಯು,real,real,noun,,Original Real Word,3,Right,Blue,mouth
+23,ಜ್ಜೆತ್ತಾಖುಂ,pseudo,pseudo,verb,ಉಜ್ಜುತ್ತಾ,Logic 3: Affix Splicing,3,Left,Red,
+24,ಹಿಪಿಮೆಯು,pseudo,pseudo,noun,ಹಿರಿಮೆಯು,Logic 1: Consonant Replacement,4,Left,Red,
+25,ಒದ್ದೆಯು,real,real,adjective,,Original Real Word,3,Right,Blue,wet
+26,ಸೆಳ್ಳು,pseudo,pseudo,noun,ಸುಳ್ಳು,Logic 2: Vowel Replacement,2,Left,Red,
+27,ತೀರು,real,real,verb,,Original Real Word,2,Right,Blue,die
+28,ಹುಣ್ಣಿನಿಯು,pseudo,pseudo,adjective,ಹುಣ್ಣಿಮೆಯು,Logic 4: Prefix Shift,4,Left,Red,
+29,ಚೀಡಿಯು,pseudo,pseudo,noun,ಚಡಿಯು,Logic 2: Vowel Replacement,3,Left,Red,
+30,ಈನ್ಮನು,pseudo,pseudo,verb,ಆದೇಶ,Logic 4: Prefix Shift,3,Left,Red,
+31,ದಾಟಿಯಲ್ಲೂ,real,real,noun,,Original Real Word,4,Right,Blue,in that manner also
+32,ಲೋಸವು,pseudo,pseudo,adjective,ಲೋಹವು,Logic 1: Consonant Replacement,3,Left,Red,
+33,ಸಮಿತಿಯು,real,real,noun,,Original Real Word,4,Right,Blue,association
+34,ಧೀಫ್ತನು,pseudo,pseudo,verb,ಧಾವಿಸು,Logic 4: Prefix Shift,3,Left,Red,
+35,ಸಂಡಿಲು,pseudo,pseudo,noun,ಸೊಂಡಿಲು,Logic 2: Vowel Replacement,3,Left,Red,
+36,ಹಳತು,real,real,adjective,,Original Real Word,3,Right,Blue,old
+37,ಫೆಕ್ಕು,pseudo,pseudo,noun,ಬೆಕ್ಕು,Logic 1: Consonant Replacement,2,Left,Red,
+38,ಅಕಸ್ಮಾತಾಗಿ,real,real,adverb,,Original Real Word,5,Right,Blue,unexpectedly
+39,ಕಣ್ಣು,real,real,noun,,Original Real Word,2,Right,Blue,eye
+40,ಕಬಳಿಸು,real,real,verb,,Original Real Word,4,Right,Blue,swallow
+41,ಇಚ್ಚುಖ್ಕಾಗಿ,pseudo,pseudo,adjective,ಅಚ್ಚುಮೆಚ್ಚು,Logic 4: Prefix Shift,4,Left,Red,
+42,ರಾಗವು,real,real,noun,,Original Real Word,3,Right,Blue,tune
+43,ತಾಜವು,real,real,adjective,,Original Real Word,3,Right,Blue,fresh
+44,ಎಠನು,pseudo,pseudo,verb,ಉಜ್ಜುತ್ತಾ,Logic 4: Prefix Shift,3,Left,Red,
+45,ಆಕಾಶವು,real,real,noun,,Original Real Word,4,Right,Blue,sky
+46,ಮಾತ್ರ,real,real,adverb,,Original Real Word,2,Right,Blue,only
+47,ಗಾಳಿಪಟವು,real,real,noun,,Original Real Word,5,Right,Blue,kite
+48,ಷ್ಠವುಆಕಾ,pseudo,pseudo,adjective,ಶ್ರೇಷ್ಠವು,Logic 3: Affix Splicing,4,Left,Red,
+49,ಐಮ್ಮನು,pseudo,pseudo,noun,ಅಮ್ಮನು,Logic 2: Vowel Replacement,3,Left,Red,
 50,ಈನಂದಿಸು,pseudo,pseudo,verb,ಆನಂದಿಸು,Logic 2: Vowel Replacement,4,Left,Red,
-51,ಶ್ರೋಷ್ಠಷವು,pseudo,pseudo,adjective,ಶ್ರೇಷ್ಠವು,Logic 4: Prefix Shift,4,Left,Red,
-52,ಅಕಸ್ಮಾತಾಗಿ,real,real,adverb,,Original Real Word,5,Right,Blue,unexpectedly
-53,ಕಳುಹಿಸುತ್ತಾ,real,real,verb,,Original Real Word,5,Right,Blue,sending
-54,ರಿದಿಂದಖುಳಿತು,pseudo,pseudo,adverb,ಮುಜುಗರದಿಂದ,Logic 3: Affix Splicing,6,Left,Red,
-55,ಹೀಸರು,pseudo,pseudo,noun,ಹೆಸರು,Logic 2: Vowel Replacement,3,Left,Red,
-56,ಹಿತವು,real,real,adjective,,Original Real Word,3,Right,Blue,good
-57,ಕಾಡು,real,real,noun,,Original Real Word,2,Right,Blue,forest
-58,ಎಠನು,pseudo,pseudo,verb,ಉಜ್ಜುತ್ತಾ,Logic 4: Prefix Shift,3,Left,Red,
-59,ಬೇಗ,real,real,adverb,,Original Real Word,2,Right,Blue,soon
-60,ಇಡು,real,real,verb,,Original Real Word,2,Right,Blue,keep
-61,ಹುಣ್ಣಿನಿಯು,pseudo,pseudo,adjective,ಹುಣ್ಣಿಮೆಯು,Logic 4: Prefix Shift,4,Left,Red,
-62,ಪೊಚ್ಚಾಗಿ,pseudo,pseudo,adverb,ಪೆಚ್ಚಾಗಿ,Logic 2: Vowel Replacement,3,Left,Red,
-63,ಈಯಿಲು,pseudo,pseudo,noun,ಆಟವು,Logic 4: Prefix Shift,3,Left,Red,
-64,ಎತ್ತರವು,real,real,adjective,,Original Real Word,4,Right,Blue,tall
-65,ಯೋಜನೆಯು,real,real,noun,,Original Real Word,4,Right,Blue,plan
-66,ಭರವಸೆಯಿಂದ,real,real,adverb,,Original Real Word,6,Right,Blue,with confidence
-67,ರುಸುಖಲ್ಪ,pseudo,pseudo,verb,ಸತ್ಕರಿಸು,Logic 3: Affix Splicing,4,Left,Red,
-68,ಉದ್ದವು,real,real,adjective,,Original Real Word,3,Right,Blue,tall
-69,ಹಿತ,real,real,verb,,Original Real Word,2,Right,Blue,good
-70,ಸಮಿತಿಯು,real,real,noun,,Original Real Word,4,Right,Blue,association
-71,ಈರೋಗ್ಯಹೆಯಿಂದ,pseudo,pseudo,adjective,ಆರೋಗ್ಯಕರವು,Logic 4: Prefix Shift,6,Left,Red,
-72,ಥಟ್ಟನೆ,real,real,adverb,,Original Real Word,3,Right,Blue,immediately
-73,ಧುಮುಕು,real,real,verb,,Original Real Word,3,Right,Blue,dive
-74,ಚೃಕ್ಕವಾಗಿ,pseudo,pseudo,adverb,ಚಿಕ್ಕದಾಗಿ,Logic 4: Prefix Shift,4,Left,Red,
-75,ಚೀಡಿಯು,pseudo,pseudo,noun,ಚಡಿಯು,Logic 2: Vowel Replacement,3,Left,Red,
-76,ಳಾಡುಅಲು,pseudo,pseudo,verb,ಉರುಳಾಡು,Logic 3: Affix Splicing,4,Left,Red,
-77,ಒದ್ದೆಯು,real,real,adjective,,Original Real Word,3,Right,Blue,wet
-78,ತಿಂಘೆಲ್ಲಾ,pseudo,pseudo,adverb,ತಂಪಾಗಿ,Logic 4: Prefix Shift,3,Left,Red,
-79,ಸೊಂಡಿಲು,real,real,noun,,Original Real Word,3,Right,Blue,trunk
-80,ಗಟ್ಟಿಯಾಗಿ,real,real,adverb,,Original Real Word,4,Right,Blue,hardly
-81,ಷ್ಠವುಆಕಾ,pseudo,pseudo,adjective,ಶ್ರೇಷ್ಠವು,Logic 3: Affix Splicing,4,Left,Red,
-82,ಜಾಗೃವು,pseudo,pseudo,noun,ಜಾಗವು,Logic 2: Vowel Replacement,3,Left,Red,
-83,ಅಟ್ಟಿಸು,real,real,verb,,Original Real Word,3,Right,Blue,chase
-84,ಬುಳಿಯು,pseudo,pseudo,adjective,ಬಿಳಿಯು,Logic 2: Vowel Replacement,3,Left,Red,
-85,ಕುಳಾಗಿ,pseudo,pseudo,verb,ಕೂಡಿಸು,Logic 4: Prefix Shift,3,Left,Red,
-86,ನುಣುಪು,real,real,adjective,,Original Real Word,3,Right,Blue,refine
-87,ಸುಳ್ಳು,real,real,noun,,Original Real Word,2,Right,Blue,lie
-88,ಕಟ್ಟುನಿಟ್ಟಾಗಿ,real,real,adverb,,Original Real Word,5,Right,Blue,strictly
-89,ಸೆಳ್ಳು,pseudo,pseudo,noun,ಸುಳ್ಳು,Logic 2: Vowel Replacement,2,Left,Red,
-90,ಆಛೆೇಲೆ,pseudo,pseudo,adverb,ಆಮೇಲೆ,Logic 1: Consonant Replacement,3,Left,Red,
+51,ಯೋಜನೆಯು,real,real,noun,,Original Real Word,4,Right,Blue,plan
+52,ಹೊಸ್ಮಾಸು,pseudo,pseudo,adjective,ಹೊಸತು,Logic 4: Prefix Shift,3,Left,Red,
+53,ಚೃಕ್ಕವಾಗಿ,pseudo,pseudo,adverb,ಚಿಕ್ಕದಾಗಿ,Logic 4: Prefix Shift,4,Left,Red,
+54,ಚೃರು,pseudo,pseudo,noun,ಚೂರು,Logic 2: Vowel Replacement,2,Left,Red,
+55,ನಿಯಂತ್ರಿಸುತ್ತಾ,real,real,verb,,Original Real Word,5,Right,Blue,regulating
+56,ಸಿಂಹವು,real,real,noun,,Original Real Word,3,Right,Blue,lion
+57,ರುಸುಖಲ್ಪ,pseudo,pseudo,verb,ಸತ್ಕರಿಸು,Logic 3: Affix Splicing,4,Left,Red,
+58,ಶ್ರೋಷ್ಠಷವು,pseudo,pseudo,adjective,ಶ್ರೇಷ್ಠವು,Logic 4: Prefix Shift,4,Left,Red,
+59,ಕೈಯು,real,real,noun,,Original Real Word,2,Right,Blue,hand
+60,ಉದ್ದವು,real,real,adjective,,Original Real Word,3,Right,Blue,tall
+61,ರಿದಿಂದಖುಳಿತು,pseudo,pseudo,adverb,ಮುಜುಗರದಿಂದ,Logic 3: Affix Splicing,6,Left,Red,
+62,ಸ್ನೇಹಿತರು,real,real,noun,,Original Real Word,4,Right,Blue,friends (male/female)
+63,ಎಂದಿಗೂ,real,real,adverb,,Original Real Word,3,Right,Blue,always
+64,ಖಾಯಿಯು,pseudo,pseudo,noun,ಕಾಯಿಯು,Logic 1: Consonant Replacement,3,Left,Red,
+65,ಕುಳಾಗಿ,pseudo,pseudo,verb,ಕೂಡಿಸು,Logic 4: Prefix Shift,3,Left,Red,
+66,ಬುಳಿಯು,pseudo,pseudo,adjective,ಬಿಳಿಯು,Logic 2: Vowel Replacement,3,Left,Red,
+67,ಮೌನವು,real,real,noun,,Original Real Word,3,Right,Blue,silence
+68,ಮುರಿ,real,real,verb,,Original Real Word,2,Right,Blue,break
+69,ಜನರು,real,real,noun,,Original Real Word,2,Right,Blue,people
+70,ಪೊಚ್ಚಾಗಿ,pseudo,pseudo,adverb,ಪೆಚ್ಚಾಗಿ,Logic 2: Vowel Replacement,3,Left,Red,
+71,ಒಣದ್ರಾಕ್ಷಿಯು,real,real,noun,,Original Real Word,5,Right,Blue,raisin
+72,ಉಳಿದು,real,real,adjective,,Original Real Word,3,Right,Blue,remaining
+73,ನಿಶ್ಯಬ್ಧವಾಗಿ,real,real,adverb,,Original Real Word,5,Right,Blue,calmly
+74,ಟಿಲುಹೊಂ,pseudo,pseudo,noun,ಗಂಟಲು,Logic 3: Affix Splicing,3,Left,Red,
+75,ಸರಿಪಡಿಸಿಕೊಳ್ಳುತ್ತಾ,real,real,verb,,Original Real Word,8,Right,Blue,repairing
+76,ನೆರಳು,real,real,noun,,Original Real Word,3,Right,Blue,shade
+77,ಳಾಡುಅಲು,pseudo,pseudo,verb,ಉರುಳಾಡು,Logic 3: Affix Splicing,4,Left,Red,
+78,ಒದ್ದೆಕು,pseudo,pseudo,adjective,ಒದ್ದೆಯು,Logic 1: Consonant Replacement,3,Left,Red,
+79,ಆಛೆೇಲೆ,pseudo,pseudo,adverb,ಆಮೇಲೆ,Logic 1: Consonant Replacement,3,Left,Red,
+80,ಬೂದು,real,real,adjective,,Original Real Word,2,Right,Blue,gray
+81,ಹೀಸರು,pseudo,pseudo,noun,ಹೆಸರು,Logic 2: Vowel Replacement,3,Left,Red,
+82,ಮತ್ತೆ,real,real,adverb,,Original Real Word,2,Right,Blue,again
+83,ಅಡಿಯು,real,real,noun,,Original Real Word,3,Right,Blue,foot
+84,ಚರ್ಚಿಸು,real,real,verb,,Original Real Word,3,Right,Blue,discuss
+85,ಕ್ವಲ್ಪವು,pseudo,pseudo,adjective,ಸ್ವಲ್ಪವು,Logic 1: Consonant Replacement,3,Left,Red,
+86,ಎದೀರುತ್ತಾ,pseudo,pseudo,verb,ಉದುರುತ್ತಾ,Logic 2: Vowel Replacement,4,Left,Red,
+87,ಎತ್ತರವು,real,real,adjective,,Original Real Word,4,Right,Blue,tall
+88,ತಿಂಘೆಲ್ಲಾ,pseudo,pseudo,adverb,ತಂಪಾಗಿ,Logic 4: Prefix Shift,3,Left,Red,
+89,ಈಯಿಲು,pseudo,pseudo,noun,ಆಟವು,Logic 4: Prefix Shift,3,Left,Red,
+90,ಭರವಸೆಯಿಂದ,real,real,adverb,,Original Real Word,6,Right,Blue,with confidence

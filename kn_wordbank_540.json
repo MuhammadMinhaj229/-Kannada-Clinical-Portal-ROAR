@@ -38,6 +38,33 @@
   ],
   "validated": [
     {
+      "word": "ಆಟವು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -1.05,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಈಗಲೂ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.34,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಒಣ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.0,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ಹೂ",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -52,33 +79,6 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": -0.53,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಅಳು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -1.43,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಎಸೆ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.72,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಇಡು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.99,
       "c": 0.25,
       "d": 0.0
     },
@@ -106,6 +106,96 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": -0.2,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಮರಗಳು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.46,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಕಸವು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.41,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಜನರು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.01,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ರಜವು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.27,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಭಯವಾಗು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.15,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ವನವು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.57,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಸರ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.0,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಮಗ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.0,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಹಣ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.0,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ರಥ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -155,38 +245,11 @@
       "d": 0.0
     },
     {
-      "word": "ಹಾಡು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -1.19,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಹುಳು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
       "b": -0.78,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಮಾತು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -1.01,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಮಗು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -1.23,
       "c": 0.25,
       "d": 0.0
     },
@@ -218,11 +281,29 @@
       "d": 0.0
     },
     {
+      "word": "ಮುರಿ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.53,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ನಡೆ",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
       "b": -0.78,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ನೋಡು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -1.36,
       "c": 0.25,
       "d": 0.0
     },
@@ -299,24 +380,6 @@
       "d": 0.0
     },
     {
-      "word": "ಬಾಗು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.03,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಬೀಸು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.34,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಚಾಚು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -344,29 +407,11 @@
       "d": 0.0
     },
     {
-      "word": "ಲಾಗ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.42,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ನೆಡು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 0.27,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಸುರಿ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.22,
       "c": 0.25,
       "d": 0.0
     },
@@ -488,6 +533,15 @@
       "d": 0.0
     },
     {
+      "word": "ಇಷ್ಟ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.91,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ಒಮ್ಮೆ",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -506,11 +560,11 @@
       "d": 0.0
     },
     {
-      "word": "ಅತ್ತು",
+      "word": "ಔಷಧವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.46,
+      "b": -0.5,
       "c": 0.25,
       "d": 0.0
     },
@@ -520,15 +574,6 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": -0.61,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಆಟವು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -1.05,
       "c": 0.25,
       "d": 0.0
     },
@@ -578,20 +623,11 @@
       "d": 0.0
     },
     {
-      "word": "ಈಗಲೂ",
+      "word": "ಆಸೆಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.34,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಆಮೆಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.46,
+      "b": 0.31,
       "c": 0.25,
       "d": 0.0
     },
@@ -614,11 +650,20 @@
       "d": 0.0
     },
     {
-      "word": "ಅಪಾಯ",
+      "word": "ತಂದ",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.16,
+      "b": -0.32,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಕಂಡು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.22,
       "c": 0.25,
       "d": 0.0
     },
@@ -740,29 +785,11 @@
       "d": 0.0
     },
     {
-      "word": "ಬಗ್ಗು",
+      "word": "ಬಿದ್ದು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.77,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಬನ್ನಿ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.89,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಕಚ್ಚು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -1.18,
+      "b": -0.59,
       "c": 0.25,
       "d": 0.0
     },
@@ -794,11 +821,29 @@
       "d": 0.0
     },
     {
-      "word": "ಸುಳ್ಳು",
+      "word": "ಕಷ್ಟ",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.2,
+      "b": 0.07,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಕಿತ್ತು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.26,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಸುಸ್ತು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.12,
       "c": 0.25,
       "d": 0.0
     },
@@ -826,6 +871,24 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 1.62,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಸಮಯವು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.43,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಬಸವನು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.2,
       "c": 0.25,
       "d": 0.0
     },
@@ -866,29 +929,20 @@
       "d": 0.0
     },
     {
-      "word": "ಕೋತಿಯು",
+      "word": "ಬಾಯಿಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.78,
+      "b": -1.09,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ತಾಯಿಯು",
+      "word": "ಮುಖವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -1.03,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಟೋಪಿಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.91,
+      "b": -0.88,
       "c": 0.25,
       "d": 0.0
     },
@@ -902,29 +956,29 @@
       "d": 0.0
     },
     {
-      "word": "ಹೆಸರು",
+      "word": "ಬಿಸಿಲು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -1.46,
+      "b": -0.77,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜಾಮೂನು",
+      "word": "ಮೊಸರು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.73,
+      "b": -0.97,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕೂದಲು",
+      "word": "ಹಿಡಿದು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -1.3,
+      "b": -0.57,
       "c": 0.25,
       "d": 0.0
     },
@@ -961,6 +1015,15 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": -1.45,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ತಿರುಗು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.8,
       "c": 0.25,
       "d": 0.0
     },
@@ -1037,47 +1100,29 @@
       "d": 0.0
     },
     {
-      "word": "ಬೇಳೆಯು",
+      "word": "ಗೆರೆಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.45,
+      "b": -0.19,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜಾಗವು",
+      "word": "ನಗೆಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.12,
+      "b": -0.18,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಾಯಿಯು",
+      "word": "ನೆರಳು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.07,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ರಾಣಿಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.09,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಬೆರೆಸು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.47,
+      "b": -0.22,
       "c": 0.25,
       "d": 0.0
     },
@@ -1091,20 +1136,20 @@
       "d": 0.0
     },
     {
-      "word": "ಹೊರಟು",
+      "word": "ಸರಿಸು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.07,
+      "b": 0.3,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕೂಡಿಸು",
+      "word": "ಗದರು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.09,
+      "b": 0.31,
       "c": 0.25,
       "d": 0.0
     },
@@ -1190,38 +1235,29 @@
       "d": 0.0
     },
     {
-      "word": "ಚಡಿಯು",
+      "word": "ಮೌನವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.15,
+      "b": 0.8,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜೋಡಿಯು",
+      "word": "ರಾಗವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.58,
+      "b": 0.74,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಾಕನು",
+      "word": "ಸುಳಿವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.73,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ನೆರೆಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 1.39,
+      "b": 1.27,
       "c": 0.25,
       "d": 0.0
     },
@@ -1235,15 +1271,6 @@
       "d": 0.0
     },
     {
-      "word": "ಭಾವಿಸು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 1.38,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಧಾವಿಸು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -1253,38 +1280,11 @@
       "d": 0.0
     },
     {
-      "word": "ಧುಮುಕು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.74,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ದೊರಕು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.97,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಕೆದರು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 0.69,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಸವಾರಿ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.51,
       "c": 0.25,
       "d": 0.0
     },
@@ -1388,15 +1388,6 @@
       "d": 0.0
     },
     {
-      "word": "ಅತ್ತೆಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.38,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಆಡುತ್ತಾ",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -1460,6 +1451,24 @@
       "d": 0.0
     },
     {
+      "word": "ಎಂದಿಗೂ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.84,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಅವಸರದಿಂದ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.73,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ಆಕಾಶವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -1469,11 +1478,11 @@
       "d": 0.0
     },
     {
-      "word": "ಆಟಿಕೆಯು",
+      "word": "ಆಹಾರವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.51,
+      "b": -0.01,
       "c": 0.25,
       "d": 0.0
     },
@@ -1496,20 +1505,20 @@
       "d": 0.0
     },
     {
-      "word": "ಅಲುಗಿಸು",
+      "word": "ಪಾತ್ರೆಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.7,
+      "b": -0.54,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಸುಮ್ಮನೆ",
+      "word": "ಸ್ನಾನವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.53,
+      "b": -0.85,
       "c": 0.25,
       "d": 0.0
     },
@@ -1523,24 +1532,6 @@
       "d": 0.0
     },
     {
-      "word": "ಹೆಮ್ಮೆಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 1.41,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಮುಖ್ಯವು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.96,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಶುಭ್ರವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -1550,29 +1541,38 @@
       "d": 0.0
     },
     {
-      "word": "ಹಾಗೆಲ್ಲಾ",
+      "word": "ಕ್ರಮವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.57,
+      "b": 1.2,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಪೆಚ್ಚಾಗಿ",
+      "word": "ರಾಜ್ಯವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.45,
+      "b": 1.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಥಟ್ಟನೆ",
+      "word": "ಗ್ರಹಿಸು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.64,
+      "b": 1.31,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಪ್ರಯಾಣ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.61,
       "c": 0.25,
       "d": 0.0
     },
@@ -1613,6 +1613,15 @@
       "d": 0.0
     },
     {
+      "word": "ಬೆಂಕಿಯು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.73,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ಗಂಟಲು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -1622,29 +1631,20 @@
       "d": 0.0
     },
     {
-      "word": "ಗೊಂಬೆಯು",
+      "word": "ಸಿಂಹವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -1.05,
+      "b": -0.57,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಸೊಂಡಿಲು",
+      "word": "ಚಂದವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.54,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಕುಂಟನು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.36,
+      "b": -0.22,
       "c": 0.25,
       "d": 0.0
     },
@@ -1676,11 +1676,11 @@
       "d": 0.0
     },
     {
-      "word": "ಘರ್ಜನೆ",
+      "word": "ಚರ್ಚಿಸು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.58,
+      "b": 1.32,
       "c": 0.25,
       "d": 0.0
     },
@@ -1766,24 +1766,6 @@
       "d": 0.0
     },
     {
-      "word": "ಒಳ್ಳೆಯದು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.04,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಈಜಾಡುತ್ತಾ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.12,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಉತ್ತಮವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -1793,20 +1775,38 @@
       "d": 0.0
     },
     {
-      "word": "ಆರಿಸುತ್ತಾ",
+      "word": "ದೃಶ್ಯವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.77,
+      "b": 1.35,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಅಗೆಯುತ್ತಾ",
+      "word": "ಉತ್ಸವವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.82,
+      "b": 1.05,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ವ್ಯಕ್ತಿಯು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.73,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಸೃಷ್ಟಿಸು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 1.45,
       "c": 0.25,
       "d": 0.0
     },
@@ -1847,20 +1847,20 @@
       "d": 0.0
     },
     {
-      "word": "ತಿದ್ದುತ್ತಾ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.18,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಶ್ರೇಷ್ಠವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 1.43,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಪ್ರಶ್ನಿಸು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.53,
       "c": 0.25,
       "d": 0.0
     },
@@ -2000,15 +2000,6 @@
       "d": 0.0
     },
     {
-      "word": "ಸಕ್ಕರೆಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.69,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಬರೆಯುತ್ತಾ",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -2027,24 +2018,6 @@
       "d": 0.0
     },
     {
-      "word": "ಚಿಕ್ಕದಾಗಿ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.27,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ದೊಡ್ಡದಾಗಿ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": -0.11,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಗಟ್ಟಿಯಾಗಿ",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -2054,47 +2027,74 @@
       "d": 0.0
     },
     {
-      "word": "ಜಿಗಿಯುತ್ತಾ",
+      "word": "ಆಸ್ಪತ್ರೆಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.11,
+      "b": -0.24,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಟ್ಟಿಹಾಕು",
+      "word": "ಚಿತ್ರಗಳು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.23,
+      "b": -0.41,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಹುಣ್ಣಿಮೆಯು",
+      "word": "ಸ್ನೇಹಿತರು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.19,
+      "b": 0.19,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದಯವಿಟ್ಟು",
+      "word": "ವಿಚಿತ್ರವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.62,
+      "b": 1.08,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದೇಶಕ್ಕಾಗಿ",
+      "word": "ಪಶ್ಚಿಮವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.07,
+      "b": 1.18,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಪತ್ರಿಕೆಯು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.5,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಪ್ರಜೆಗಳು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 1.43,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ವಾಕ್ಯಗಳು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 0.78,
       "c": 0.25,
       "d": 0.0
     },
@@ -2117,15 +2117,6 @@
       "d": 0.0
     },
     {
-      "word": "ಜಿಗುಪ್ಸೆಯು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 1.95,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
       "word": "ಕಲ್ಮಶವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -2135,11 +2126,29 @@
       "d": 0.0
     },
     {
+      "word": "ಜಿಗುಪ್ಸೆಯು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 1.95,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ಕಲ್ಪನೆಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 1.69,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ಸತ್ಕರಿಸು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 1.62,
       "c": 0.25,
       "d": 0.0
     },
@@ -2158,15 +2167,6 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 1.58,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ಸತ್ಕರಿಸು",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 1.62,
       "c": 0.25,
       "d": 0.0
     },
@@ -2198,6 +2198,15 @@
       "d": 0.0
     },
     {
+      "word": "ಬೆರಳುಗಳು",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": -0.55,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
       "word": "ಗಾಳಿಪಟವು",
       "realpseudo": "real",
       "corpusId": "kn-real",
@@ -2212,15 +2221,6 @@
       "corpusId": "kn-real",
       "a": 1.0,
       "b": 1.26,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ತಬ್ಬಿಬ್ಬಾಗಿ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 1.62,
       "c": 0.25,
       "d": 0.0
     },
@@ -2243,20 +2243,11 @@
       "d": 0.0
     },
     {
-      "word": "ಕಳುಹಿಸುತ್ತಾ",
+      "word": "ಒಣದ್ರಾಕ್ಷಿಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.43,
-      "c": 0.25,
-      "d": 0.0
-    },
-    {
-      "word": "ನೆನಪಿಸುತ್ತಾ",
-      "realpseudo": "real",
-      "corpusId": "kn-real",
-      "a": 1.0,
-      "b": 0.46,
+      "b": 0.38,
       "c": 0.25,
       "d": 0.0
     },
@@ -2270,11 +2261,20 @@
       "d": 0.0
     },
     {
-      "word": "ಅಪ್ಪಳಿಸುತ್ತಾ",
+      "word": "ವ್ಯಾಪಾರಿಗಳು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.39,
+      "b": 0.85,
+      "c": 0.25,
+      "d": 0.0
+    },
+    {
+      "word": "ವಿಚಾರಿಸುತ್ತಾ",
+      "realpseudo": "real",
+      "corpusId": "kn-real",
+      "a": 1.0,
+      "b": 1.11,
       "c": 0.25,
       "d": 0.0
     },
@@ -2288,29 +2288,29 @@
       "d": 0.0
     },
     {
-      "word": "ತರಕಾರಿಗಳು",
+      "word": "ರಾಜಕುಮಾರಿಯು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": -0.38,
+      "b": 0.04,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಆರೋಗ್ಯಕರವು",
+      "word": "ನಕ್ಷತ್ರಗಳು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.03,
+      "b": -0.22,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಟ್ಟುನಿಟ್ಟಾಗಿ",
+      "word": "ನಿಶ್ಯಬ್ಧವಾಗಿ",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 1.5,
+      "b": 1.11,
       "c": 0.25,
       "d": 0.0
     },
@@ -2324,11 +2324,11 @@
       "d": 0.0
     },
     {
-      "word": "ಅವಸರದಿಂದ",
+      "word": "ಸಿಟ್ಟಿನಿಂದಲೇ",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.73,
+      "b": 0.62,
       "c": 0.25,
       "d": 0.0
     },
@@ -2342,11 +2342,11 @@
       "d": 0.0
     },
     {
-      "word": "ಅರಚಿಕೊಳ್ಳುತ್ತಾ",
+      "word": "ಬೈರಾಗಿಯೊಬ್ಬನು",
       "realpseudo": "real",
       "corpusId": "kn-real",
       "a": 1.0,
-      "b": 0.96,
+      "b": 1.92,
       "c": 0.25,
       "d": 0.0
     },
@@ -2468,7 +2468,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹೀ",
+      "word": "ಹೌ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2477,16 +2477,16 @@
       "d": 0.0
     },
     {
-      "word": "ಊಡು",
+      "word": "ಐಡು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.99,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಹಾಲೊ",
+      "word": "ಹೀಲು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2504,11 +2504,11 @@
       "d": 0.0
     },
     {
-      "word": "ಮಗಾ",
+      "word": "ಮಿಗು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.23,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -2522,7 +2522,7 @@
       "d": 0.0
     },
     {
-      "word": "ಗೋಜು",
+      "word": "ಗೀಜು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2531,7 +2531,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮೈಜು",
+      "word": "ಮೃಜು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2540,7 +2540,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕೌಡಿ",
+      "word": "ಕೃಡಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2553,12 +2553,12 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.22,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ತೂರು",
+      "word": "ತುರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2576,7 +2576,7 @@
       "d": 0.0
     },
     {
-      "word": "ಒಲ್ಲಿ",
+      "word": "ಔಲ್ಲಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2585,16 +2585,16 @@
       "d": 0.0
     },
     {
-      "word": "ಅತ್ತೇ",
+      "word": "ಋತ್ತು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಎಲೆಯೃ",
+      "word": "ಐಲೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2603,7 +2603,7 @@
       "d": 0.0
     },
     {
-      "word": "ಈಗೂಲೂ",
+      "word": "ಓಗಲೂ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2612,16 +2612,16 @@
       "d": 0.0
     },
     {
-      "word": "ಅಪಾಯಿ",
+      "word": "ಇಪಾಯ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.16,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಒದಗೋ",
+      "word": "ಅದಗು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2630,7 +2630,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅರಿವೊ",
+      "word": "ಇರಿವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2639,7 +2639,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮೂದ್ದು",
+      "word": "ಮೌದ್ದು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2652,21 +2652,21 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.18,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಸುಳ್ಳಿ",
+      "word": "ಸೆಳ್ಳು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.2,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಬಿಳಿಯಿ",
+      "word": "ಬುಳಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2675,25 +2675,25 @@
       "d": 0.0
     },
     {
-      "word": "ಕೋತಿಯೌ",
+      "word": "ಕಾತಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.78,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಹೆಸರೀ",
+      "word": "ಹೀಸರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ತೋರೋಸು",
+      "word": "ತಾರಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2702,7 +2702,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹೊಸೇತು",
+      "word": "ಹಸತು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2711,7 +2711,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹೇಗೆವೆ",
+      "word": "ಹೇಗೋವೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2724,12 +2724,12 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.12,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಧರೇಸು",
+      "word": "ಧಿರಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2738,7 +2738,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹಿತಾವು",
+      "word": "ಹೈತವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2760,12 +2760,12 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.15,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಬೀಯಸು",
+      "word": "ಬಿಯಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2774,7 +2774,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕೆದರೆ",
+      "word": "ಕೊದರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2792,7 +2792,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಕ್ಕನೆ",
+      "word": "ಇಕ್ಕನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2801,7 +2801,7 @@
       "d": 0.0
     },
     {
-      "word": "ಊದ್ದವು",
+      "word": "ಓದ್ದವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2810,7 +2810,7 @@
       "d": 0.0
     },
     {
-      "word": "ಇರಿತ್ತಾ",
+      "word": "ಉರುತ್ತಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2819,7 +2819,7 @@
       "d": 0.0
     },
     {
-      "word": "ಓಟ್ಟಿಸು",
+      "word": "ಇಟ್ಟಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2828,7 +2828,7 @@
       "d": 0.0
     },
     {
-      "word": "ಏಕೆರುವೆ",
+      "word": "ಓಕಿರುವೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2841,21 +2841,21 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.41,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಪೃಚ್ಚಾಗಿ",
+      "word": "ಪೊಚ್ಚಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.45,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಒಜ್ಜುತ್ತಾ",
+      "word": "ಎಜ್ಜುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2864,16 +2864,16 @@
       "d": 0.0
     },
     {
-      "word": "ಸೊಂಡಿಲೆ",
+      "word": "ಸಂಡಿಲು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.54,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಮೂರ್ಖನೂ",
+      "word": "ಮೇರ್ಖನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2882,7 +2882,7 @@
       "d": 0.0
     },
     {
-      "word": "ನಮೂನೇಯು",
+      "word": "ನಿಮೂನೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2900,16 +2900,16 @@
       "d": 0.0
     },
     {
-      "word": "ಈಜೊಡುತ್ತಾ",
+      "word": "ಊಜಾಡುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.12,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಎದುರುತ್ತಾ",
+      "word": "ಎದೀರುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2918,16 +2918,16 @@
       "d": 0.0
     },
     {
-      "word": "ತಿದ್ದುತ್ತೂ",
+      "word": "ತುದ್ದುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.18,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಆನಂದಿಸೌ",
+      "word": "ಈನಂದಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2936,7 +2936,7 @@
       "d": 0.0
     },
     {
-      "word": "ಶಿಕ್ಷಕನೃ",
+      "word": "ಶುಕ್ಷಕನೌ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2945,7 +2945,7 @@
       "d": 0.0
     },
     {
-      "word": "ಉಸಿರಾಟೇವು",
+      "word": "ಎಸಿರಾಟವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2954,7 +2954,7 @@
       "d": 0.0
     },
     {
-      "word": "ಪುಸ್ತುಕವು",
+      "word": "ಪೆಸ್ತಕಿವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2963,25 +2963,25 @@
       "d": 0.0
     },
     {
-      "word": "ಚಿಕ್ಕದೈಗಿ",
+      "word": "ಚುಕ್ಕದೋಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.27,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಟ್ಟಿಹುಕು",
+      "word": "ಕಿಟ್ಟಿಹಾಕು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.23,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ವಿಸ್ಮಯೇವು",
+      "word": "ವುಸ್ಮಯವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2990,7 +2990,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕಲ್ಪನೌಯು",
+      "word": "ಕಿಲ್ಪನೊಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -2999,7 +2999,7 @@
       "d": 0.0
     },
     {
-      "word": "ಎತ್ತೆಕೊಳ್ಳು",
+      "word": "ಉತ್ತಿಕೊಳ್ಳು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3008,7 +3008,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಕೇಸ್ಮಾತಾಗಿ",
+      "word": "ಇಕಸ್ಮಾತೃಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3017,16 +3017,16 @@
       "d": 0.0
     },
     {
-      "word": "ಕೆಳುಹಿಸುತ್ತಾ",
+      "word": "ಕಿಳುಹಿಸುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.43,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಉದ್ದೇಶೃಸುತ್ತಾ",
+      "word": "ಎದ್ದೇಶಿಸುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3035,7 +3035,7 @@
       "d": 0.0
     },
     {
-      "word": "ಪ್ರತಿಧ್ವನಿಯೃ",
+      "word": "ಪ್ರಿತಿಧ್ವನಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3044,7 +3044,7 @@
       "d": 0.0
     },
     {
-      "word": "ಭರವಸೇಯಿಂದ",
+      "word": "ಭಿರವಸೆಯಿಂದ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3053,7 +3053,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕುಳಿತುಕಿಳ್ಳುತ್ತಾ",
+      "word": "ಕೈಳಿತುಕೊಳ್ಳಿತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3062,7 +3062,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕವೃಡೆಬಳಸುತ್ತಾ",
+      "word": "ಕಿವಡೆಬಳಸೊತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3071,7 +3071,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸೂರಿಪಡಿಸಿಕೊಳ್ಳುತ್ತಾ",
+      "word": "ಸಿರಿಪಡಾಸಿಕೀಳ್ಳುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3080,7 +3080,7 @@
       "d": 0.0
     },
     {
-      "word": "ಊಗು",
+      "word": "ಊಲು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3098,7 +3098,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮೀರು",
+      "word": "ಣೀರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3107,16 +3107,16 @@
       "d": 0.0
     },
     {
-      "word": "ರಾಡು",
+      "word": "ಶಾಡು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.19,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದೀನು",
+      "word": "ಶಿೀನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3134,7 +3134,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹೂಡು",
+      "word": "ಘೂಡು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3143,11 +3143,11 @@
       "d": 0.0
     },
     {
-      "word": "ಹಾಗು",
+      "word": "ಟಾಗು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.03,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -3161,7 +3161,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮೆಜು",
+      "word": "ನೆದು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3179,7 +3179,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹಿಮ",
+      "word": "ಖಿತ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3188,7 +3188,7 @@
       "d": 0.0
     },
     {
-      "word": "ಶೂ",
+      "word": "ಮೂ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3197,7 +3197,7 @@
       "d": 0.0
     },
     {
-      "word": "ಆರೇಲೆ",
+      "word": "ಆಛೆೇಲೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3206,7 +3206,7 @@
       "d": 0.0
     },
     {
-      "word": "ಇನಿಯು",
+      "word": "ಇನಿಯೋ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3219,7 +3219,7 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -3233,7 +3233,7 @@
       "d": 0.0
     },
     {
-      "word": "ಊಹಿಶು",
+      "word": "ಊಶಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3242,7 +3242,7 @@
       "d": 0.0
     },
     {
-      "word": "ತೆಕ್ಕು",
+      "word": "ಫೆಕ್ಕು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3251,7 +3251,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮಪ್ಪು",
+      "word": "ಥಪ್ಪು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3287,25 +3287,25 @@
       "d": 0.0
     },
     {
-      "word": "ಜಾಯಿಯು",
+      "word": "ಥಾಯಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.03,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜಾಮೂಕು",
+      "word": "ಜಾಗೂಕು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.73,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಟಿರುಚು",
+      "word": "ಖಿರುಚು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3314,7 +3314,7 @@
       "d": 0.0
     },
     {
-      "word": "ಶಾಣನು",
+      "word": "ಝಾಣನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3332,20 +3332,20 @@
       "d": 0.0
     },
     {
-      "word": "ಪಾಯಿಯು",
+      "word": "ಖಾಯಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.07,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಮೊರಟು",
+      "word": "ಶೊರಟು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.07,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -3359,7 +3359,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸಪನೆ",
+      "word": "ಹಮನೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3368,20 +3368,20 @@
       "d": 0.0
     },
     {
-      "word": "ಜೋಜಿಯು",
+      "word": "ಝೋಡಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.58,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಭಾಚಿಸು",
+      "word": "ಲಾವಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.38,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -3390,12 +3390,12 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.97,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಬಿಳಿಜು",
+      "word": "ಟಿಳಿಚು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3404,7 +3404,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಜ್ಜಿಟು",
+      "word": "ಅಲ್ಲಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3422,7 +3422,7 @@
       "d": 0.0
     },
     {
-      "word": "ಏಡುತ್ತಾ",
+      "word": "ಏಯುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3462,7 +3462,7 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.57,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -3476,11 +3476,11 @@
       "d": 0.0
     },
     {
-      "word": "ಗೊಂಬೆಪು",
+      "word": "ತೊಂಬೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.05,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -3503,7 +3503,7 @@
       "d": 0.0
     },
     {
-      "word": "ಯೋಜನೆಮು",
+      "word": "ಹೋಜನೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3512,25 +3512,25 @@
       "d": 0.0
     },
     {
-      "word": "ಒಳ್ಳೆವದು",
+      "word": "ಒಯ್ಳೆಯದು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.04,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಅಗೆನುತ್ತಾ",
+      "word": "ಅಖೆಯುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.82,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಸ್ವಲ್ಪದು",
+      "word": "ಕ್ವಲ್ಪವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3539,7 +3539,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಂಗಜವು",
+      "word": "ಅಂಸಳವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3548,7 +3548,7 @@
       "d": 0.0
     },
     {
-      "word": "ಇರುರೆಗಳು",
+      "word": "ಇಶುವೆಗಳು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3575,7 +3575,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮಾತಾಳುತ್ತಾ",
+      "word": "ಪಾತಾಡುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3584,25 +3584,25 @@
       "d": 0.0
     },
     {
-      "word": "ಜಿಗಿಬುತ್ತಾ",
+      "word": "ಚಿಗಿಯುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.11,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಬೇಶಕ್ಕಾಗಿ",
+      "word": "ಗೇಶಕ್ಕಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.07,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜಲ್ಮಶವು",
+      "word": "ಘಲ್ಮಶವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3611,7 +3611,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸತ್ಕತಿಸು",
+      "word": "ಹತ್ಕರಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3620,7 +3620,7 @@
       "d": 0.0
     },
     {
-      "word": "ಚಾಳಿಪಟವು",
+      "word": "ಘಾಳಿಪಳವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3629,7 +3629,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅವಲಂಭಿನು",
+      "word": "ಅರಲಂಷಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3638,34 +3638,34 @@
       "d": 0.0
     },
     {
-      "word": "ಅಪ್ಪಳಿನುತ್ತಾ",
+      "word": "ಅಮ್ಮಲಿಬುತ್ತ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.39,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಟ್ಟುಹಿಟ್ಟಾಗಿ",
+      "word": "ಖಟ್ಟುಚಿಟ್ಟಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.5,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಅರಟಿಕೊಳ್ಳುತ್ತಾ",
+      "word": "ಅಲಚಿಕೊಬ್ಭುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.96,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜ್ಞಾನಿಗಶೆಲ್ಲರು",
+      "word": "ಯಾಹಿಗಳೆಲ್ಲಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3674,7 +3674,7 @@
       "d": 0.0
     },
     {
-      "word": "ನರ್ತನಶಾಡುತ್ತಾ",
+      "word": "ಣರ್ತನಲಾಡುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3683,7 +3683,7 @@
       "d": 0.0
     },
     {
-      "word": "ಲಟ್ಟೆಹಾಕಿಕೊಳ್ಳುತ್ತಾ",
+      "word": "ಢಟ್ಟೆಳಾಕಿಬೊಳ್ಳುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3692,7 +3692,7 @@
       "d": 0.0
     },
     {
-      "word": "ಟವುಅಳಿ",
+      "word": "ಟವುಳಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3701,7 +3701,7 @@
       "d": 0.0
     },
     {
-      "word": "ಲಿಯುಆಮೇ",
+      "word": "ಲಿಯುಮೇ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3710,16 +3710,16 @@
       "d": 0.0
     },
     {
-      "word": "ಮೆಯುಎದೆ",
+      "word": "ಮೆಯುದೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಣಗುಈಗ",
+      "word": "ಣಗುಗ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3728,7 +3728,7 @@
       "d": 0.0
     },
     {
-      "word": "ಳಿದುಅನಿ",
+      "word": "ಳಿದುನಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3737,7 +3737,7 @@
       "d": 0.0
     },
     {
-      "word": "ಡಿಯುಊಹಿ",
+      "word": "ಡಿಯುಹಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3746,7 +3746,7 @@
       "d": 0.0
     },
     {
-      "word": "ದೇಶಅಮ್ಮ",
+      "word": "ದೋಶನ್ಮ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3755,7 +3755,7 @@
       "d": 0.0
     },
     {
-      "word": "ಪ್ಪನುಮಲ",
+      "word": "ಪ್ಪನುಲ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3764,7 +3764,7 @@
       "d": 0.0
     },
     {
-      "word": "ಗಿಲುಅಜ್ಜಿ",
+      "word": "ಗುಲುಝ್ಜಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3773,7 +3773,7 @@
       "d": 0.0
     },
     {
-      "word": "ಜ್ಜನುಅಣ್ಣ",
+      "word": "ಜ್ಜಿನುಮ್ಣ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3782,16 +3782,16 @@
       "d": 0.0
     },
     {
-      "word": "ಯಿಯುಟೋಪಿ",
+      "word": "ಯುಯುಠೋ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.03,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ರಿಸುಕೋತಿ",
+      "word": "ರುಸುಖೋ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3800,7 +3800,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹಿಯುಹುಡು",
+      "word": "ಹಿಯುಡು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3809,7 +3809,7 @@
       "d": 0.0
     },
     {
-      "word": "ಳಿಯುಕಿರು",
+      "word": "ಳಿಯುರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3818,16 +3818,16 @@
       "d": 0.0
     },
     {
-      "word": "ತ್ತೆಯುಖುಷಿ",
+      "word": "ತ್ತೊಯುಗು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.38,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಳಕುಜೋರಾ",
+      "word": "ಳಕುರಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3836,7 +3836,7 @@
       "d": 0.0
     },
     {
-      "word": "ಣನುಭಾರ",
+      "word": "ಣಿನುಪಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3845,25 +3845,25 @@
       "d": 0.0
     },
     {
-      "word": "ಗವುರಾಣಿ",
+      "word": "ಗಿವುಲಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.12,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಡಿಸುಸಾಲಾ",
+      "word": "ಡುಸುಹಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.09,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಸತುಧರಿ",
+      "word": "ಸಿತುತ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3872,7 +3872,7 @@
       "d": 0.0
     },
     {
-      "word": "ರುತ್ತಾಬೇಳೆ",
+      "word": "ರೆತ್ತಾಭೇ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3881,34 +3881,34 @@
       "d": 0.0
     },
     {
-      "word": "ರೆಸುಹಳ",
+      "word": "ರೆಸುಳ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.47,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಡಿಯುಕೆದ",
+      "word": "ಡಿಯುದ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.58,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಮುಕುಇಲ್ಲೇ",
+      "word": "ಮೆಕುಳ್ಲೇ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.74,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಟ್ಟಿಸುದೊರ",
+      "word": "ಟ್ಟುಸುಧೊ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3917,7 +3917,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮನೆಬೋಳಾ",
+      "word": "ಮಿನೆಭೋ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3926,16 +3926,16 @@
       "d": 0.0
     },
     {
-      "word": "ಡಿಯುಹಿತ",
+      "word": "ಡಿಯುತ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.15,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ವಿಸುಆಪ್ತ",
+      "word": "ವುಸುಫ್ತ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3944,16 +3944,16 @@
       "d": 0.0
     },
     {
-      "word": "ವಿಸುನೆರೆ",
+      "word": "ವುಸುಣೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.38,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಷವುಬಿಳಿ",
+      "word": "ಷಿವುಭಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3962,7 +3962,7 @@
       "d": 0.0
     },
     {
-      "word": "ಟಲುಸೊಂಡಿ",
+      "word": "ಟಿಲುಹೊಂ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3971,7 +3971,7 @@
       "d": 0.0
     },
     {
-      "word": "ಜ್ಜುತ್ತಾಕುಂಟ",
+      "word": "ಜ್ಜೆತ್ತಾಖುಂ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3980,7 +3980,7 @@
       "d": 0.0
     },
     {
-      "word": "ಪಾಗಿಹಾಗೆ",
+      "word": "ಪೀಗಿಶಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -3989,16 +3989,16 @@
       "d": 0.0
     },
     {
-      "word": "ರ್ಜನೆಥಟ್ಟ",
+      "word": "ರ್ಜಿನೆದ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.58,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಭ್ರವುದುಷ್ಟ",
+      "word": "ಭ್ರಿವುಧು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4007,16 +4007,16 @@
       "d": 0.0
     },
     {
-      "word": "ಮ್ಮೆಯುಪೆಚ್ಚಾ",
+      "word": "ಮ್ಮೊಯುಫೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.41,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಯ್ಗೆಯುಚಂದ್ರ",
+      "word": "ಯ್ಗೊಯುಛಂ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4025,7 +4025,7 @@
       "d": 0.0
     },
     {
-      "word": "ಲ್ಪವುತಿದ್ದು",
+      "word": "ಲ್ಪಿವುಥಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4052,7 +4052,7 @@
       "d": 0.0
     },
     {
-      "word": "ರವುಒಳ್ಳೆ",
+      "word": "ರಿವುಯ್ಳೆಯ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4061,11 +4061,11 @@
       "d": 0.0
     },
     {
-      "word": "ಡುತ್ತಾಆರಿ",
+      "word": "ಡೆತ್ತಾಲಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.12,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -4115,7 +4115,7 @@
       "d": 0.0
     },
     {
-      "word": "ಯುತ್ತಾಮಾತಾ",
+      "word": "ಯೆತ್ತಾನಾತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4124,25 +4124,25 @@
       "d": 0.0
     },
     {
-      "word": "ದಾಗಿಗಟ್ಟಿ",
+      "word": "ದೀಗಿಘಟ್ಟಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.27,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದಾಗಿಶಿಕ್ಷ",
+      "word": "ದೀಗಿಷಿಕ್ಷ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.11,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕಿಯುದಯ",
+      "word": "ಕುಯುಧಯ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4151,7 +4151,7 @@
       "d": 0.0
     },
     {
-      "word": "ಮೆಚ್ಚುದೇಶ",
+      "word": "ಮೊಚ್ಚುಧೇಶ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4164,7 +4164,7 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.19,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
@@ -4178,7 +4178,7 @@
       "d": 0.0
     },
     {
-      "word": "ರಿಸುಕಲ್ಪ",
+      "word": "ರುಸುಖಲ್ಪ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4187,7 +4187,7 @@
       "d": 0.0
     },
     {
-      "word": "ಶವುತಬ್ಬಿ",
+      "word": "ಶಿವುಥಬ್ಬಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4196,7 +4196,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸುತ್ತಾಎಡಗ",
+      "word": "ಪುಸುತ್ತಾಢಗ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4205,7 +4205,7 @@
       "d": 0.0
     },
     {
-      "word": "ರಾಟವುಗಾಳಿಪ",
+      "word": "ರಾಟವುಗಾಪ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4214,7 +4214,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸ್ಮಾತಾಗಿಕಳುಹಿ",
+      "word": "ಸ್ಮೀತಾಗಿಖಳು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4223,16 +4223,16 @@
       "d": 0.0
     },
     {
-      "word": "ಪಿಸುತ್ತಾಅಪ್ಪಳಿ",
+      "word": "ಪುಸುತ್ತಾಫ್ಪಳಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಶಿಸುತ್ತಾಪ್ರತಿಧ್ವ",
+      "word": "ಶುಸುತ್ತಾಫ್ರತಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4241,7 +4241,7 @@
       "d": 0.0
     },
     {
-      "word": "ತ್ರಿಸುತ್ತಾಅವಸ",
+      "word": "ತ್ರುಸುತ್ತಾರಸರ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4250,16 +4250,16 @@
       "d": 0.0
     },
     {
-      "word": "ಕರವುಭರವ",
+      "word": "ಕಿರವುಪರವ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.03,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ರದಿಂದಕುಳಿತು",
+      "word": "ರಿದಿಂದಖುಳಿತು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4268,7 +4268,7 @@
       "d": 0.0
     },
     {
-      "word": "ತ್ತಿದ್ದಾಗಜ್ಞಾನಿಗ",
+      "word": "ತ್ತುದ್ದಾಗಝ್ಞಾನಿಗ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4277,7 +4277,7 @@
       "d": 0.0
     },
     {
-      "word": "ಲ್ಲಿಡುತ್ತಾಕವಡೆ",
+      "word": "ಲ್ಲುಡುತ್ತಾಖವಡೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4286,7 +4286,7 @@
       "d": 0.0
     },
     {
-      "word": "ಬಿಡುತ್ತಾಸರಿಪ",
+      "word": "ಬುಡುತ್ತಾಹರಿಪ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4295,7 +4295,7 @@
       "d": 0.0
     },
     {
-      "word": "ಆಟಳಿಲು",
+      "word": "ಈಯಿಲು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4304,7 +4304,7 @@
       "d": 0.0
     },
     {
-      "word": "ಇಲಿಮೇಲೆ",
+      "word": "ಉನೇಲೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4313,16 +4313,16 @@
       "d": 0.0
     },
     {
-      "word": "ಆಮೆದೆಯು",
+      "word": "ಈಧೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಒಣಗಲೂ",
+      "word": "ಅಘಲೂ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4331,7 +4331,7 @@
       "d": 0.0
     },
     {
-      "word": "ಉಳಿನಿಸು",
+      "word": "ಇಳಿಸೈ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4340,7 +4340,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಡಿಹಿಸು",
+      "word": "ಇಶಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4349,7 +4349,7 @@
       "d": 0.0
     },
     {
-      "word": "ಆದೇಮ್ಮನು",
+      "word": "ಈನ್ಮನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4358,7 +4358,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಪ್ಪಲಗು",
+      "word": "ಇಳಗು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4367,7 +4367,7 @@
       "d": 0.0
     },
     {
-      "word": "ಬಾಗಿಜ್ಜಿಯು",
+      "word": "ಬೂಗಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4376,7 +4376,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಜ್ಜಣ್ಣನು",
+      "word": "ಇಮ್ಣನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4385,16 +4385,16 @@
       "d": 0.0
     },
     {
-      "word": "ತಾಯಿಪಿಯು",
+      "word": "ತೀಫಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -1.03,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ತೋರಿತಿಯು",
+      "word": "ತಾಥಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4403,7 +4403,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸಿಹಿಡುಕು",
+      "word": "ಸಾಢುಕು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4412,7 +4412,7 @@
       "d": 0.0
     },
     {
-      "word": "ಬಿಳಿರುಚು",
+      "word": "ಬುಲುಚು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4421,16 +4421,16 @@
       "d": 0.0
     },
     {
-      "word": "ಅತ್ತೆಷಿಯು",
+      "word": "ಇಸಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.38,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕೊಳರಾಗಿ",
+      "word": "ಕೊಳಗೊ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4439,7 +4439,7 @@
       "d": 0.0
     },
     {
-      "word": "ಜಾಣರವು",
+      "word": "ಜೀಲವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4448,25 +4448,25 @@
       "d": 0.0
     },
     {
-      "word": "ಜಾಗಣಿಯು",
+      "word": "ಜೀಮಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.12,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಕೂಡಿಲಾಗಿ",
+      "word": "ಕುಳಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.09,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಹೊಸರಿಸು",
+      "word": "ಹೊಸ್ಮಾಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4475,7 +4475,7 @@
       "d": 0.0
     },
     {
-      "word": "ಇರುಳೆಯು",
+      "word": "ಉಯೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4484,34 +4484,34 @@
       "d": 0.0
     },
     {
-      "word": "ಬೆರೆಳತು",
+      "word": "ಬೊಯತು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.47,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಜೋಡಿದರು",
+      "word": "ಜಾಧರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.58,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಧುಮುಲ್ಲೇನು",
+      "word": "ಧೆಳ್ಲೇನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.74,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಅಟ್ಟಿರಕು",
+      "word": "ಇರಕು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4520,7 +4520,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸಮಳಾಗಿ",
+      "word": "ಸಿಯಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4529,16 +4529,16 @@
       "d": 0.0
     },
     {
-      "word": "ಚಡಿತವು",
+      "word": "ಚಿಥವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.15,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಧಾವಿಪ್ತನು",
+      "word": "ಧೀಫ್ತನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4547,16 +4547,16 @@
       "d": 0.0
     },
     {
-      "word": "ಭಾವಿರೆಯು",
+      "word": "ಭೀಲೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.38,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದೋಷಳಿಚು",
+      "word": "ದಾಯಿಚು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4565,7 +4565,7 @@
       "d": 0.0
     },
     {
-      "word": "ಗಂಟಡಿಲು",
+      "word": "ಗಿಂಢಿಲು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4574,7 +4574,7 @@
       "d": 0.0
     },
     {
-      "word": "ಉಜ್ಜುಟನು",
+      "word": "ಎಠನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4583,7 +4583,7 @@
       "d": 0.0
     },
     {
-      "word": "ತಂಪಾಗೆಲ್ಲಾ",
+      "word": "ತಿಂಘೆಲ್ಲಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4592,16 +4592,16 @@
       "d": 0.0
     },
     {
-      "word": "ಘರ್ಜಟ್ಟನೆ",
+      "word": "ಘಿಠ್ಟನೆ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.58,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಶುಭ್ರಷ್ಟನು",
+      "word": "ಶೆಸ್ಟನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4610,16 +4610,16 @@
       "d": 0.0
     },
     {
-      "word": "ಹೆಮ್ಮೆಚ್ಚಾಗಿ",
+      "word": "ಹೊಛ್ಚಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.41,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ನೇಯ್ಗೆದ್ರನು",
+      "word": "ನೇಯ್ಗೆನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4628,7 +4628,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸ್ವಲ್ಪದ್ದುತ್ತಾ",
+      "word": "ಸ್ವಿಧ್ದುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4637,7 +4637,7 @@
       "d": 0.0
     },
     {
-      "word": "ಶ್ರೇಷ್ಠಶವು",
+      "word": "ಶ್ರೋಷ್ಠಷವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4646,7 +4646,7 @@
       "d": 0.0
     },
     {
-      "word": "ಉರುಗಿಸು",
+      "word": "ಎರುಘಿಸು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4655,7 +4655,7 @@
       "d": 0.0
     },
     {
-      "word": "ಎತ್ತಯದು",
+      "word": "ಒತ್ತವದು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4664,16 +4664,16 @@
       "d": 0.0
     },
     {
-      "word": "ಈಜಾಸುತ್ತಾ",
+      "word": "ಊಜಾಹುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.12,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಆನಂಯುತ್ತಾ",
+      "word": "ಈನಂವುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4682,7 +4682,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕಣನೆಯು",
+      "word": "ಕಿಣಣೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4691,7 +4691,7 @@
       "d": 0.0
     },
     {
-      "word": "ಹಿರಿನವು",
+      "word": "ಹುರಿಣವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4700,7 +4700,7 @@
       "d": 0.0
     },
     {
-      "word": "ಉದ್ಗನೆಯು",
+      "word": "ಎದ್ಗಣೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4709,7 +4709,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸಮಿರೆಯು",
+      "word": "ಸಿಮಿಲೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4718,7 +4718,7 @@
       "d": 0.0
     },
     {
-      "word": "ಬರೆಡುತ್ತಾ",
+      "word": "ಬಿರೆಢುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4727,25 +4727,25 @@
       "d": 0.0
     },
     {
-      "word": "ಚಿಕ್ಕಯಾಗಿ",
+      "word": "ಚೃಕ್ಕವಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.27,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದೊಡ್ಡಕನು",
+      "word": "ದಡ್ಡಖನು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": -0.11,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಶಿಕ್ಷವಿಟ್ಟು",
+      "word": "ಶುಕ್ಷರಿಟ್ಟು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4754,7 +4754,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಚ್ಚುಕ್ಕಾಗಿ",
+      "word": "ಇಚ್ಚುಖ್ಕಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4767,12 +4767,12 @@
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.19,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ದಾಟಿಯುತ್ತಾ",
+      "word": "ದೀಟಿವುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4790,7 +4790,7 @@
       "d": 0.0
     },
     {
-      "word": "ಕಲ್ಮಬ್ಬಾಗಿ",
+      "word": "ಕಿಲ್ಮಭ್ಬಾಗಿ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4799,7 +4799,7 @@
       "d": 0.0
     },
     {
-      "word": "ಸ್ಥಾಪಿಗಡೆಯು",
+      "word": "ಸ್ಥೀಪಿಘಡೆಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4808,7 +4808,7 @@
       "d": 0.0
     },
     {
-      "word": "ಉಸಿರಾಪಟವು",
+      "word": "ಎಸಿಫಟವು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4817,7 +4817,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಕಸ್ಮಾಹಿಸುತ್ತಾ",
+      "word": "ಇಕಶಿಸುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4826,16 +4826,16 @@
       "d": 0.0
     },
     {
-      "word": "ನೆನಪಿಳಿಸುತ್ತಾ",
+      "word": "ನೊನಯಿಸುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 0.46,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಉದ್ದೇಶಿಧ್ವನಿಯು",
+      "word": "ಎದ್ದೇತ್ವನಿಯು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4844,7 +4844,7 @@
       "d": 0.0
     },
     {
-      "word": "ನಿಯಂತ್ರಿರದಿಂದ",
+      "word": "ನುಯಂತ್ರಿಲದಿಂದ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4853,16 +4853,16 @@
       "d": 0.0
     },
     {
-      "word": "ಆರೋಗ್ಯಸೆಯಿಂದ",
+      "word": "ಈರೋಗ್ಯಹೆಯಿಂದ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
-      "b": 1.03,
+      "b": 0.0,
       "c": 0.25,
       "d": 0.0
     },
     {
-      "word": "ಮುಜುಗಕೊಳ್ಳುತ್ತಾ",
+      "word": "ಮೆಜುಗಖೊಳ್ಳುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4871,7 +4871,7 @@
       "d": 0.0
     },
     {
-      "word": "ಅಂಟಿಸುಳೆಲ್ಲರು",
+      "word": "ಇಂಟಿಸುಯೆಲ್ಲರು",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4880,7 +4880,7 @@
       "d": 0.0
     },
     {
-      "word": "ನಾಡಿಯಳಸುತ್ತಾ",
+      "word": "ನೀಡಿಯಯಸುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,
@@ -4889,7 +4889,7 @@
       "d": 0.0
     },
     {
-      "word": "ನಿಟ್ಟುಸಿಕೊಳ್ಳುತ್ತಾ",
+      "word": "ನುಟ್ಟುಸಿಖೊಳ್ಳುತ್ತಾ",
       "realpseudo": "pseudo",
       "corpusId": "kn-pseudo",
       "a": 1.0,

@@ -279,7 +279,12 @@ for idx, r in enumerate(rw_rows, start=2):
     
     ws_rw.cell(row=idx, column=6, value=int(r.get("syllables") or 1)).alignment = align_center
     ws_rw.cell(row=idx, column=7, value=r.get("Age band")).alignment = align_center
-    ws_rw.cell(row=idx, column=8, value=float(r.get("mean_AoA") or 0.0)).alignment = align_center
+    aoa_raw = (r.get("mean_AoA") or "").strip()
+    try:
+        aoa_val = float(aoa_raw)
+    except ValueError:
+        aoa_val = aoa_raw or "NA"
+    ws_rw.cell(row=idx, column=8, value=aoa_val).alignment = align_center
     ws_rw.cell(row=idx, column=9, value=int(r.get("phonemes") or 0)).alignment = align_center
     ws_rw.cell(row=idx, column=10, value=int(r.get("morphemes") or 0)).alignment = align_center
 
