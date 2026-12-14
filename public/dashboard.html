@@ -10,27 +10,29 @@
   <script src="/xlsx.full.min.js"></script>
   <style>
     :root {
-      --bg: #0f172a;
-      --card-bg: #1e293b;
-      --card-border: #334155;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --success: #10b981;
-      --warning: #f59e0b;
-      --danger: #ef4444;
-      --accent: #38bdf8;
+      --bg: #ffffff;
+      --surface: #fafafa;
+      --surface-alt: #f4f4f5;
+      --card-bg: #ffffff;
+      --card-border: #e4e4e7;
+      --border-strong: #111111;
+      --text-main: #111111;
+      --text-muted: #52525b;
+      --primary: #111111;
+      --primary-hover: #27272a;
+      --accent: #111111;
+      --danger: #111111;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg);
+      background-color: var(--surface);
       color: var(--text-main);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
+      -webkit-font-smoothing: antialiased;
     }
 
     .kannada-text {
@@ -39,12 +41,13 @@
 
     /* Header */
     header {
-      background-color: #0b1120;
+      background-color: #ffffff;
       border-bottom: 1px solid var(--card-border);
       padding: 1rem 2rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 1rem;
     }
 
     .brand {
@@ -54,21 +57,24 @@
     }
 
     .brand-icon {
-      width: 32px;
-      height: 32px;
-      background: linear-gradient(135deg, #2563eb, #38bdf8);
+      width: 34px;
+      height: 34px;
+      background: #111111;
       border-radius: 6px;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      color: #fff;
+      font-size: 0.95rem;
+      color: #ffffff;
+      letter-spacing: -0.02em;
     }
 
     .brand-title h1 {
-      font-size: 1.125rem;
+      font-size: 1.05rem;
       font-weight: 700;
       letter-spacing: -0.02em;
+      color: #111111;
     }
     .brand-title p {
       font-size: 0.75rem;
@@ -83,42 +89,44 @@
 
     /* Navigation Tabs */
     .nav-tabs {
-      background-color: #111827;
+      background-color: #ffffff;
       border-bottom: 1px solid var(--card-border);
       padding: 0 2rem;
       display: flex;
-      gap: 0.5rem;
+      gap: 0.25rem;
+      overflow-x: auto;
     }
 
     .tab-btn {
       background: none;
       border: none;
       color: var(--text-muted);
-      padding: 1rem 1.25rem;
-      font-size: 0.875rem;
+      padding: 0.9rem 1.15rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
       display: flex;
       align-items: center;
       gap: 0.5rem;
       border-bottom: 2px solid transparent;
-      transition: all 0.15s ease;
+      white-space: nowrap;
+      transition: color 0.15s ease, border-color 0.15s ease;
     }
 
     .tab-btn:hover {
-      color: var(--text-main);
+      color: #111111;
     }
 
     .tab-btn.active {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
+      color: #111111;
+      border-bottom-color: #111111;
     }
 
     /* Main Container */
     main {
       flex: 1;
-      padding: 2rem;
-      max-width: 1400px;
+      padding: 1.75rem 2rem 3rem;
+      max-width: 1440px;
       margin: 0 auto;
       width: 100%;
     }
@@ -139,96 +147,114 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
       margin-bottom: 1.25rem;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--card-border);
     }
 
     .card-title {
-      font-size: 1rem;
-      font-weight: 600;
+      font-size: 0.975rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      color: #111111;
     }
 
     /* Metric Grid */
     .metrics-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 1rem;
       margin-bottom: 1.5rem;
     }
 
     .metric-card {
-      background-color: var(--card-bg);
+      background-color: #ffffff;
       border: 1px solid var(--card-border);
       border-radius: 8px;
-      padding: 1.25rem;
+      padding: 1.15rem 1.25rem;
     }
 
     .metric-label {
-      font-size: 0.75rem;
+      font-size: 0.7rem;
+      font-weight: 600;
       color: var(--text-muted);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 0.5rem;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.4rem;
     }
 
     .metric-value {
-      font-size: 1.75rem;
+      font-size: 1.65rem;
       font-weight: 700;
-      color: var(--text-main);
+      color: #111111;
+      letter-spacing: -0.02em;
     }
 
     .metric-sub {
       font-size: 0.75rem;
-      color: var(--accent);
-      margin-top: 0.25rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
     }
 
     /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      padding: 0.625rem 1rem;
-      font-size: 0.875rem;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.55rem 0.95rem;
+      font-size: 0.825rem;
       font-weight: 600;
       border-radius: 6px;
-      border: 1px solid transparent;
+      border: 1px solid #d4d4d8;
+      background-color: #ffffff;
+      color: #111111;
       cursor: pointer;
       text-decoration: none;
-      transition: background 0.15s ease, border-color 0.15s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
+    .btn:hover { background-color: #f4f4f5; border-color: #111111; }
 
     .btn-primary {
-      background-color: var(--primary);
-      color: #fff;
+      background-color: #111111;
+      color: #ffffff;
+      border-color: #111111;
     }
-    .btn-primary:hover { background-color: var(--primary-hover); }
+    .btn-primary:hover { background-color: #27272a; border-color: #27272a; }
 
     .btn-secondary {
-      background-color: #334155;
-      color: var(--text-main);
-      border-color: #475569;
+      background-color: #ffffff;
+      color: #111111;
+      border-color: #d4d4d8;
     }
-    .btn-secondary:hover { background-color: #475569; }
+    .btn-secondary:hover { background-color: #f4f4f5; border-color: #111111; }
+    .btn-secondary.active {
+      background-color: #111111;
+      color: #ffffff;
+      border-color: #111111;
+    }
 
     .btn-danger {
-      background-color: #7f1d1d;
-      color: #fca5a5;
-      border-color: #991b1b;
+      background-color: #ffffff;
+      color: #111111;
+      border-color: #a1a1aa;
     }
-    .btn-danger:hover { background-color: #991b1b; }
+    .btn-danger:hover { background-color: #111111; color: #ffffff; border-color: #111111; }
 
     .btn-success {
-      background-color: #065f46;
-      color: #6ee7b7;
-      border-color: #047857;
+      background-color: #111111;
+      color: #ffffff;
+      border-color: #111111;
     }
-    .btn-success:hover { background-color: #047857; }
+    .btn-success:hover { background-color: #27272a; }
 
     .btn-sm {
-      padding: 0.375rem 0.625rem;
+      padding: 0.35rem 0.65rem;
       font-size: 0.75rem;
     }
 
@@ -238,112 +264,229 @@
     }
     .form-label {
       display: block;
-      font-size: 0.8125rem;
-      font-weight: 500;
+      font-size: 0.8rem;
+      font-weight: 600;
       margin-bottom: 0.375rem;
-      color: var(--text-muted);
+      color: #111111;
     }
     .form-control {
       width: 100%;
-      padding: 0.625rem 0.75rem;
-      background-color: #0b1120;
-      border: 1px solid var(--card-border);
+      padding: 0.55rem 0.75rem;
+      background-color: #ffffff;
+      border: 1px solid #d4d4d8;
       border-radius: 6px;
-      color: var(--text-main);
-      font-size: 0.875rem;
+      color: #111111;
+      font-size: 0.85rem;
     }
     .form-control:focus {
       outline: none;
-      border-color: var(--primary);
+      border-color: #111111;
     }
     .form-row {
       display: flex;
       gap: 1rem;
+      flex-wrap: wrap;
     }
-    .form-row > * { flex: 1; }
+    .form-row > * { flex: 1; min-width: 200px; }
 
     /* Tables */
     .table-container {
       overflow-x: auto;
       border: 1px solid var(--card-border);
       border-radius: 6px;
+      background: #ffffff;
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.875rem;
+      font-size: 0.84rem;
       text-align: left;
     }
     thead {
-      background-color: #0b1120;
+      background-color: var(--surface-alt);
       border-bottom: 1px solid var(--card-border);
     }
     th {
-      padding: 0.75rem 1rem;
-      font-size: 0.75rem;
-      font-weight: 600;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.7rem;
+      font-weight: 700;
       color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.05em;
+      white-space: nowrap;
     }
     td {
-      padding: 0.875rem 1rem;
-      border-bottom: 1px solid #1e293b;
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid #f4f4f5;
       vertical-align: middle;
+      color: #111111;
     }
+    tbody tr:last-child td { border-bottom: none; }
     tbody tr:hover {
-      background-color: rgba(255, 255, 255, 0.02);
+      background-color: #fafafa;
     }
 
-    /* Badges */
+    /* Monochrome Badges */
     .badge {
       display: inline-flex;
       align-items: center;
-      padding: 0.25rem 0.5rem;
-      font-size: 0.75rem;
+      padding: 0.2rem 0.5rem;
+      font-size: 0.7rem;
       font-weight: 600;
       border-radius: 4px;
+      white-space: nowrap;
+      border: 1px solid #d4d4d8;
+      background-color: #f4f4f5;
+      color: #111111;
     }
-    .badge-real { background-color: #064e3b; color: #6ee7b7; }
-    .badge-pseudo { background-color: #451a03; color: #fcd34d; }
-    .badge-demo { background-color: #1e1b4b; color: #a5b4fc; }
-    .badge-pending { background-color: #374151; color: #9ca3af; }
-    .badge-progress { background-color: #1e3a8a; color: #93c5fd; }
-    .badge-completed { background-color: #064e3b; color: #6ee7b7; }
+    .badge-real, .badge-blue { background-color: #111111; color: #ffffff; border-color: #111111; }
+    .badge-pseudo, .badge-yellow { background-color: #ffffff; color: #111111; border-color: #111111; }
+    .badge-demo, .badge-green { background-color: #f4f4f5; color: #111111; border-color: #a1a1aa; }
+    .badge-pending, .badge-gray { background-color: #f4f4f5; color: #52525b; border-color: #e4e4e7; }
+    .badge-progress { background-color: #27272a; color: #ffffff; border-color: #27272a; }
+    .badge-completed { background-color: #111111; color: #ffffff; border-color: #111111; }
 
-    /* Session Pills */
+    /* Session Pills & View Switcher */
     .session-pills {
       display: flex;
-      gap: 0.5rem;
-      margin-bottom: 1.25rem;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
       flex-wrap: wrap;
     }
     .session-pill {
-      background-color: #0b1120;
-      border: 1px solid var(--card-border);
+      background-color: #ffffff;
+      border: 1px solid #d4d4d8;
       color: var(--text-muted);
-      padding: 0.5rem 1rem;
+      padding: 0.45rem 0.9rem;
       border-radius: 6px;
-      font-size: 0.8125rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.15s ease;
     }
     .session-pill:hover {
-      color: var(--text-main);
-      border-color: #475569;
+      color: #111111;
+      border-color: #111111;
     }
     .session-pill.active {
-      background-color: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
+      background-color: #111111;
+      border-color: #111111;
+      color: #ffffff;
     }
+
+    /* Split Real / Non-Word Layout */
+    .split-word-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .split-word-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .word-panel {
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+    .word-panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1rem;
+      background: #111111;
+      color: #ffffff;
+    }
+    .word-panel-header.outline {
+      background: #ffffff;
+      color: #111111;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .word-panel-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .word-panel-count {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.16);
+      color: #ffffff;
+    }
+    .word-panel-header.outline .word-panel-count {
+      background: #f4f4f5;
+      color: #111111;
+      border: 1px solid #d4d4d8;
+    }
+    .word-panel .table-container {
+      border: none;
+      border-radius: 0;
+      max-height: 620px;
+      overflow-y: auto;
+    }
+    .demo-strip {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      padding: 0.65rem 0.9rem;
+      margin-bottom: 1rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--card-border);
+      border-radius: 6px;
+      font-size: 0.78rem;
+    }
+    .corpus-banner {
+      background: var(--surface-alt);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .toolbar-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .segmented-control {
+      display: inline-flex;
+      border: 1px solid #d4d4d8;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .segmented-btn {
+      border: none;
+      border-right: 1px solid #d4d4d8;
+      background: #ffffff;
+      color: var(--text-muted);
+      padding: 0.42rem 0.75rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .segmented-btn:last-child { border-right: none; }
+    .segmented-btn:hover { color: #111111; background: #fafafa; }
+    .segmented-btn.active { background: #111111; color: #ffffff; }
 
     /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.75);
+      background: rgba(0, 0, 0, 0.5);
       display: none;
       align-items: center;
       justify-content: center;
@@ -352,68 +495,111 @@
     }
     .modal-backdrop.active { display: flex; }
     .modal {
-      background-color: var(--card-bg);
-      border: 1px solid var(--card-border);
+      background-color: #ffffff;
+      border: 1px solid #111111;
       border-radius: 8px;
       width: 100%;
       max-width: 540px;
       padding: 1.5rem;
+      color: #111111;
     }
     .modal-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 1.25rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--card-border);
     }
-    .modal-title { font-size: 1.125rem; font-weight: 600; }
+    .modal-title { font-size: 1.05rem; font-weight: 700; }
     .modal-close {
       background: none;
       border: none;
       color: var(--text-muted);
-      font-size: 1.5rem;
+      font-size: 1.4rem;
       cursor: pointer;
     }
+    .modal-close:hover { color: #111111; }
 
     /* Toast */
     #toast {
       position: fixed;
       bottom: 2rem;
       right: 2rem;
-      background-color: #1e293b;
-      border: 1px solid var(--primary);
-      color: #fff;
+      background-color: #111111;
+      border: 1px solid #111111;
+      color: #ffffff;
       padding: 0.75rem 1.25rem;
       border-radius: 6px;
-      font-size: 0.875rem;
+      font-size: 0.85rem;
+      font-weight: 500;
       display: none;
       z-index: 1000;
-      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
     }
 
     /* Drag & Drop Zone */
     .drop-zone {
-      border: 2px dashed var(--card-border);
+      border: 2px dashed #d4d4d8;
       border-radius: 8px;
       padding: 2rem;
       text-align: center;
       cursor: pointer;
       transition: border-color 0.15s ease, background-color 0.15s ease;
-      background-color: #0b1120;
+      background-color: var(--surface);
     }
     .drop-zone:hover, .drop-zone.dragover {
-      border-color: var(--primary);
-      background-color: rgba(37, 99, 235, 0.05);
+      border-color: #111111;
+      background-color: #f4f4f5;
     }
 
-    /* POS and Linguistic Badges */
-    .badge-noun { background-color: #2e1065; color: #c084fc; border: 1px solid #581c87; }
-    .badge-verb { background-color: #082f49; color: #38bdf8; border: 1px solid #0369a1; }
-    .badge-adj  { background-color: #064e3b; color: #4ade80; border: 1px solid #047857; }
-    .badge-adv  { background-color: #451a03; color: #facc15; border: 1px solid #b45309; }
-    .badge-key-right { background-color: #1e3a8a; color: #93c5fd; font-weight: 700; border: 1px solid #2563eb; }
-    .badge-key-left  { background-color: #7f1d1d; color: #fca5a5; font-weight: 700; border: 1px solid #dc2626; }
-    .rule-tag { font-size: 0.72rem; color: var(--text-muted); background: rgba(255,255,255,0.05); padding: 0.15rem 0.4rem; border-radius: 4px; display: inline-block; }
+    /* POS & Key Badges (Monochrome) */
+    .badge-noun, .badge-verb, .badge-adj, .badge-adv {
+      background-color: #f4f4f5;
+      color: #111111;
+      border: 1px solid #d4d4d8;
+    }
+    .badge-key-right { background-color: #111111; color: #ffffff; font-weight: 600; border: 1px solid #111111; }
+    .badge-key-left  { background-color: #ffffff; color: #111111; font-weight: 600; border: 1px solid #111111; }
+    .rule-tag { font-size: 0.72rem; color: var(--text-muted); background: #f4f4f5; padding: 0.15rem 0.4rem; border-radius: 4px; display: inline-block; }
 
+    /* Settings Radio Cards */
+    .settings-box {
+      margin-bottom: 1.5rem;
+      background: var(--surface);
+      padding: 1.15rem;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+    }
+    .radio-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.85rem 1rem;
+      border: 1px solid var(--card-border);
+      border-radius: 6px;
+      cursor: pointer;
+      background: #ffffff;
+      transition: border-color 0.15s ease;
+    }
+    .radio-card:hover { border-color: #111111; }
+    .seq-chip-real {
+      background: #111111;
+      color: #ffffff;
+      padding: 0.12rem 0.42rem;
+      border-radius: 3px;
+      font-size: 0.7rem;
+      font-family: monospace;
+    }
+    .seq-chip-pseudo {
+      background: #ffffff;
+      color: #111111;
+      border: 1px solid #111111;
+      padding: 0.12rem 0.42rem;
+      border-radius: 3px;
+      font-size: 0.7rem;
+      font-family: monospace;
+    }
   </style>
 </head>
 <body>
@@ -545,27 +731,23 @@
         </div>
 
 
-        <!-- Linguistic Proportionality & Engine Status Banner -->
-        <div style="background: rgba(30, 41, 59, 0.7); border: 1px solid var(--border); border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 1.25rem;">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem;">
-            <div>
-              <div style="font-size: 0.85rem; font-weight: 700; color: #f8fafc; margin-bottom: 0.25rem;">
-                Kannada Clinical Corpus: 540 Words (270 Real + 270 Non-Words)
-              </div>
-              <div style="font-size: 0.75rem; color: var(--text-muted); display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                <span><strong>POS:</strong> Noun: 96 | Verb: 97 | Adjective: 43 | Adverb: 34</span>
-                <span>•</span>
-                <span><strong>4 Non-Word Logics:</strong> L1 Consonant (68) | L2 Vowel (68) | L3 Splice (67) | L4 Shift (67)</span>
-              </div>
+        <!-- Corpus Overview Banner -->
+        <div class="corpus-banner">
+          <div>
+            <div style="font-size: 0.875rem; font-weight: 700; color: #111111; margin-bottom: 0.2rem;">
+              Kannada Clinical Corpus: 540 Words (270 Real Words + 270 Non-Words)
             </div>
-            <div style="display: flex; gap: 0.5rem; align-items: center;">
-              <span class="badge" style="background:#064e3b; color:#6ee7b7; border: 1px solid #059669;">
-                Dual-Constraint Engine Active
-              </span>
-              <button class="btn btn-sm btn-secondary" onclick="exportMasterCorpusDirect()" style="font-size:0.75rem;">
-                Export Master (540 CSV)
-              </button>
+            <div style="font-size: 0.75rem; color: var(--text-muted); display: flex; gap: 0.65rem; flex-wrap: wrap;">
+              <span>6 Balanced Sessions (45 Real + 45 Non-Words each)</span>
+              <span>&bull;</span>
+              <span>4 Non-Word Logics: Consonant, Vowel, Splice, Shift</span>
             </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem; align-items: center;">
+            <span class="badge">Dual-Constraint Engine Active</span>
+            <button class="btn btn-sm btn-secondary" onclick="exportMasterCorpusDirect()">
+              Export Master (540 CSV)
+            </button>
           </div>
         </div>
 
@@ -579,34 +761,91 @@
           <button class="session-pill" onclick="selectSession('6')">Session 6</button>
         </div>
 
-        <!-- Master Sub-Filters -->
-        <div id="masterTypeFilterBar" style="display: none; gap: 0.5rem; margin-bottom: 1rem;">
-          <button class="btn btn-sm btn-secondary active" id="btnFilterAll" onclick="setMasterTypeFilter('all')">All Words (540)</button>
-          <button class="btn btn-sm btn-secondary" id="btnFilterReal" onclick="setMasterTypeFilter('real')">Real Words (270)</button>
-          <button class="btn btn-sm btn-secondary" id="btnFilterPseudo" onclick="setMasterTypeFilter('pseudo')">Non-Words (270)</button>
+        <!-- View Mode & Search Toolbar -->
+        <div class="toolbar-row">
+          <div class="segmented-control" id="wordViewModeBar">
+            <button class="segmented-btn active" id="viewSplit" onclick="setWordViewMode('split')">Split: Real &amp; Non-Words</button>
+            <button class="segmented-btn" id="viewReal" onclick="setWordViewMode('real')">Real Words Only</button>
+            <button class="segmented-btn" id="viewPseudo" onclick="setWordViewMode('pseudo')">Non-Words Only</button>
+            <button class="segmented-btn" id="viewSequence" onclick="setWordViewMode('sequence')">Trial Sequence</button>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+            <input type="text" id="wordSearchInput" class="form-control" style="width: 280px;" placeholder="Filter by Kannada word, POS, or meaning..." oninput="filterWordsTable()">
+            <div id="sessionStatsText" style="font-size: 0.78rem; color: var(--text-muted); font-weight: 500;">Loading...</div>
+          </div>
         </div>
 
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; gap: 1rem;">
-          <input type="text" id="wordSearchInput" class="form-control" style="max-width: 350px;" placeholder="Filter words by Kannada or English meaning..." oninput="filterWordsTable()">
-          <div id="sessionStatsText" style="font-size: 0.8125rem; color: var(--text-muted);">Showing 95 words</div>
+        <!-- Practice Demo Strip (for Sessions 1-6) -->
+        <div id="demoWordsStrip" class="demo-strip" style="display: none;"></div>
+
+        <!-- SEPARATED REAL WORDS & NON-WORDS VIEW -->
+        <div id="splitWordsContainer" class="split-word-grid">
+          <!-- Real Words Panel -->
+          <div class="word-panel" id="realWordsPanel">
+            <div class="word-panel-header">
+              <div class="word-panel-title">Real Words (ನೈಜ ಪದಗಳು)</div>
+              <span class="word-panel-count" id="realWordsCountBadge">0</span>
+            </div>
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width: 48px;">#</th>
+                    <th>Kannada Word</th>
+                    <th>POS</th>
+                    <th>Meaning</th>
+                    <th style="width: 110px;">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="realWordsTableBody">
+                  <tr><td colspan="5" style="text-align: center; color: var(--text-muted);">Loading real words...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Non-Words Panel -->
+          <div class="word-panel" id="pseudoWordsPanel">
+            <div class="word-panel-header outline">
+              <div class="word-panel-title">Non-Words (ಕೃತಕ ಪದಗಳು)</div>
+              <span class="word-panel-count" id="pseudoWordsCountBadge">0</span>
+            </div>
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width: 48px;">#</th>
+                    <th>Kannada Non-Word</th>
+                    <th>POS</th>
+                    <th>Logic / Source</th>
+                    <th style="width: 110px;">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="pseudoWordsTableBody">
+                  <tr><td colspan="5" style="text-align: center; color: var(--text-muted);">Loading non-words...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
 
-        <div class="table-container">
+        <!-- COMBINED TRIAL SEQUENCE VIEW (Optional) -->
+        <div id="sequenceTableContainer" class="table-container" style="display: none;">
           <table>
             <thead>
               <tr>
                 <th style="width: 60px;">Trial #</th>
                 <th>Kannada Word</th>
-                <th>Lexicality</th>
-                <th>Part of Speech</th>
-                <th>Generation Logic / Source</th>
-                <th>Key (Color)</th>
+                <th>Type</th>
+                <th>POS</th>
+                <th>Logic / Source</th>
+                <th>Expected Key</th>
                 <th>Meaning</th>
                 <th>Actions</th>
               </tr>
             </thead>
             <tbody id="wordsTableBody">
-              <tr><td colspan="6" style="text-align: center; color: var(--text-muted);">Loading session words...</td></tr>
+              <tr><td colspan="8" style="text-align: center; color: var(--text-muted);">Loading session words...</td></tr>
             </tbody>
           </table>
         </div>
@@ -682,21 +921,21 @@
 
         <form id="settingsForm" onsubmit="saveSettings(event)">
           <!-- Stimulus Mode Selection -->
-          <div class="form-group" style="margin-bottom: 1.5rem; background: #0b1120; padding: 1rem; border-radius: 6px; border: 1px solid var(--card-border);">
-            <label class="form-label" style="font-weight: 600; color: #fff; margin-bottom: 0.75rem;">Word Visibility Presentation Mode</label>
+          <div class="settings-box">
+            <label class="form-label" style="margin-bottom: 0.75rem;">Word Visibility Presentation Mode</label>
             <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-              <label style="display: flex; align-items: flex-start; gap: 0.625rem; cursor: pointer;">
+              <label class="radio-card">
                 <input type="radio" name="stimulusDisplayMode" value="infinite" id="modeInfinite" checked style="margin-top: 0.25rem;" onchange="toggleTimingInputs()">
                 <div>
-                  <div style="font-weight: 600;">Stay visible until child responds (Recommended / Demo Warm-up style)</div>
+                  <div style="font-weight: 600; color: #111111;">Stay visible until child responds (Recommended / Demo Warm-up style)</div>
                   <div style="font-size: 0.75rem; color: var(--text-muted);">The word remains on screen indefinitely until the child taps Left or Right arrow. Gives children full time to process complex Kannada characters without rush.</div>
                 </div>
               </label>
 
-              <label style="display: flex; align-items: flex-start; gap: 0.625rem; cursor: pointer;">
+              <label class="radio-card">
                 <input type="radio" name="stimulusDisplayMode" value="timed" id="modeTimed" style="margin-top: 0.25rem;" onchange="toggleTimingInputs()">
                 <div>
-                  <div style="font-weight: 600;">Fixed display duration (Timed presentation)</div>
+                  <div style="font-weight: 600; color: #111111;">Fixed display duration (Timed presentation)</div>
                   <div style="font-size: 0.75rem; color: var(--text-muted);">Word flashes or displays for a specific number of seconds before blanking out.</div>
                 </div>
               </label>
@@ -737,83 +976,83 @@
 
           
           <!-- Word Presentation & Shuffle Sequence -->
-          <div class="form-group" style="margin-bottom: 1.5rem; background: #0b1120; padding: 1.25rem; border-radius: 6px; border: 1px solid var(--card-border);">
+          <div class="settings-box">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
-              <label class="form-label" style="font-weight: 600; color: #fff; margin-bottom: 0;">Word Presentation & Shuffle Sequence</label>
-              <span id="activeShuffleLabel" class="badge badge-blue">Strict Alternating</span>
+              <label class="form-label" style="margin-bottom: 0;">Word Presentation &amp; Shuffle Sequence</label>
+              <span id="activeShuffleLabel" class="badge badge-real">Strict Alternating</span>
             </div>
             <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 1rem;">Choose how Real words and Non-Words (Pseudo-words) are ordered during child testing sessions:</div>
 
-            <div style="display: grid; grid-template-columns: 1fr; gap: 0.75rem;">
+            <div style="display: grid; grid-template-columns: 1fr; gap: 0.65rem;">
               <!-- Option 1: Strict Alternating -->
-              <label style="display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem; border: 1px solid #334155; border-radius: 6px; cursor: pointer; background: #131d31;" onclick="updateShuffleLabel('Strict Alternating')">
+              <label class="radio-card" onclick="updateShuffleLabel('Strict Alternating')">
                 <input type="radio" name="shufflePattern" value="alternating" id="patternAlternating" style="margin-top: 0.25rem;">
                 <div style="flex: 1;">
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-                    <strong style="color: #38bdf8;">Strict Alternating (1 Real : 1 Non-Word)</strong>
-                    <span class="badge badge-blue">Recommended</span>
+                    <strong style="color: #111111;">Strict Alternating (1 Real : 1 Non-Word)</strong>
+                    <span class="badge badge-real">Recommended</span>
                   </div>
                   <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.5rem;">Evenly alternates between real Kannada words and non-words. Prevents repeated motor response bias.</div>
-                  <div style="display: flex; gap: 0.35rem; align-items: center; font-size: 0.7rem; font-family: monospace;">
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">Non-Word</span> &rarr; 
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">Non-Word</span> &rarr; 
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">Non-Word</span>
+                  <div style="display: flex; gap: 0.35rem; align-items: center; flex-wrap: wrap;">
+                    <span class="seq-chip-real">Real</span> &rarr;
+                    <span class="seq-chip-pseudo">Non-Word</span> &rarr;
+                    <span class="seq-chip-real">Real</span> &rarr;
+                    <span class="seq-chip-pseudo">Non-Word</span> &rarr;
+                    <span class="seq-chip-real">Real</span> &rarr;
+                    <span class="seq-chip-pseudo">Non-Word</span>
                   </div>
                 </div>
               </label>
 
               <!-- Option 2: Constrained Balanced -->
-              <label style="display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem; border: 1px solid #334155; border-radius: 6px; cursor: pointer; background: #131d31;" onclick="updateShuffleLabel('Constrained Balanced')">
+              <label class="radio-card" onclick="updateShuffleLabel('Constrained Balanced')">
                 <input type="radio" name="shufflePattern" value="constrained" id="patternConstrained" checked style="margin-top: 0.25rem;">
                 <div style="flex: 1;">
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-                    <strong style="color: #38bdf8;">Constrained Balanced (Max 2 in a Row)</strong>
-                    <span class="badge badge-green">Psycholinguistic Standard</span>
+                    <strong style="color: #111111;">Constrained Balanced (Max 2 in a Row)</strong>
+                    <span class="badge">Psycholinguistic Standard</span>
                   </div>
                   <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.5rem;">Randomized trial order with a strict guardrail: never allows more than 2 consecutive real words or non-words.</div>
-                  <div style="display: flex; gap: 0.35rem; align-items: center; font-size: 0.7rem; font-family: monospace;">
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">Real</span> &rarr; 
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">Non-Word</span> &rarr; 
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">Non-Word</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">Non-Word</span>
+                  <div style="display: flex; gap: 0.35rem; align-items: center; flex-wrap: wrap;">
+                    <span class="seq-chip-real">Real</span> &rarr;
+                    <span class="seq-chip-real">Real</span> &rarr;
+                    <span class="seq-chip-pseudo">Non-Word</span> &rarr;
+                    <span class="seq-chip-real">Real</span> &rarr;
+                    <span class="seq-chip-pseudo">Non-Word</span> &rarr;
+                    <span class="seq-chip-pseudo">Non-Word</span>
                   </div>
                 </div>
               </label>
 
               <!-- Option 3: Blocked Clusters -->
-              <label style="display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem; border: 1px solid #334155; border-radius: 6px; cursor: pointer; background: #131d31;" onclick="updateShuffleLabel('Block Clusters')">
+              <label class="radio-card" onclick="updateShuffleLabel('Block Clusters')">
                 <input type="radio" name="shufflePattern" value="blocks" id="patternBlocks" style="margin-top: 0.25rem;">
                 <div style="flex: 1;">
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-                    <strong style="color: #38bdf8;">Block Clusters (Mini-blocks of 5)</strong>
-                    <span class="badge badge-yellow">Categorical Practice</span>
+                    <strong style="color: #111111;">Block Clusters (Mini-blocks of 5)</strong>
+                    <span class="badge">Categorical Practice</span>
                   </div>
                   <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.5rem;">Groups stimuli into blocks of 5 real words followed by 5 non-words throughout the session.</div>
-                  <div style="display: flex; gap: 0.35rem; align-items: center; font-size: 0.7rem; font-family: monospace;">
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">5x Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">5x Non-Word</span> &rarr; 
-                    <span style="background: #1e3a8a; color: #93c5fd; padding: 0.15rem 0.4rem; border-radius: 3px;">5x Real</span> &rarr; 
-                    <span style="background: #854d0e; color: #fde047; padding: 0.15rem 0.4rem; border-radius: 3px;">5x Non-Word</span>
+                  <div style="display: flex; gap: 0.35rem; align-items: center; flex-wrap: wrap;">
+                    <span class="seq-chip-real">5x Real</span> &rarr;
+                    <span class="seq-chip-pseudo">5x Non-Word</span> &rarr;
+                    <span class="seq-chip-real">5x Real</span> &rarr;
+                    <span class="seq-chip-pseudo">5x Non-Word</span>
                   </div>
                 </div>
               </label>
 
               <!-- Option 4: Pure Random -->
-              <label style="display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem; border: 1px solid #334155; border-radius: 6px; cursor: pointer; background: #131d31;" onclick="updateShuffleLabel('Completely Random')">
+              <label class="radio-card" onclick="updateShuffleLabel('Completely Random')">
                 <input type="radio" name="shufflePattern" value="random" id="patternRandom" style="margin-top: 0.25rem;">
                 <div style="flex: 1;">
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-                    <strong style="color: #38bdf8;">Completely Random (Stanford ROAR Default)</strong>
+                    <strong style="color: #111111;">Completely Random (Stanford ROAR Default)</strong>
                     <span class="badge badge-gray">Unconstrained</span>
                   </div>
                   <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.5rem;">Original 50/50 probability coin flip on every trial. May produce unpredictable streaks of 4+ consecutive real or non-words.</div>
-                  <div style="display: flex; gap: 0.35rem; align-items: center; font-size: 0.7rem; font-family: monospace; color: var(--text-muted);">
-                    <span>Random 50% Real / 50% Non-Word coin flip on each trial</span>
+                  <div style="font-size: 0.72rem; font-family: monospace; color: var(--text-muted);">
+                    Random 50% Real / 50% Non-Word coin flip on each trial
                   </div>
                 </div>
               </label>
@@ -1249,22 +1488,32 @@ function renderWordsTab() {
   renderWordsTable();
 }
 
+var wordViewMode = 'split';
+
 function updateSessionPills() {
   var pills = document.getElementById('sessionPills');
   if (!pills) return;
   var masterActive = currentSession === 'master' ? 'active' : '';
-  var html = '<button class="session-pill ' + masterActive + '" style="font-weight:700;border-color:var(--accent);" onclick="selectSession(\'master\')">Master Corpus (540 Words)</button>';
+  var html = '<button class="session-pill ' + masterActive + '" onclick="selectSession(\'master\')">Master Corpus (540)</button>';
   
   [1, 2, 3, 4, 5, 6].forEach(function(n) {
     var active = currentSession === String(n) ? 'active' : '';
     html += '<button class="session-pill ' + active + '" onclick="selectSession(\'' + n + '\')">Session ' + n + '</button>';
   });
   pills.innerHTML = html;
+}
 
-  var subBar = document.getElementById('masterTypeFilterBar');
-  if (subBar) {
-    subBar.style.display = currentSession === 'master' ? 'flex' : 'none';
-  }
+function setWordViewMode(mode) {
+  wordViewMode = mode;
+  ['viewSplit', 'viewReal', 'viewPseudo', 'viewSequence'].forEach(function(id) {
+    var btn = document.getElementById(id);
+    if (btn) btn.classList.remove('active');
+  });
+  if (mode === 'split') document.getElementById('viewSplit')?.classList.add('active');
+  if (mode === 'real') document.getElementById('viewReal')?.classList.add('active');
+  if (mode === 'pseudo') document.getElementById('viewPseudo')?.classList.add('active');
+  if (mode === 'sequence') document.getElementById('viewSequence')?.classList.add('active');
+  renderWordsTable();
 }
 
 function selectSession(n) {
@@ -1373,19 +1622,16 @@ function downloadBlob(content, filename) {
 }
 
 function renderWordsTable() {
-  var tbody = document.getElementById('wordsTableBody');
-  if (!tbody) return;
-
   var isMaster = currentSession === 'master';
-  var words = isMaster ? getMasterList() : getSessionList(currentSession);
+  var fullList = isMaster ? getMasterList() : getSessionList(currentSession);
 
-  if (isMaster && masterTypeFilter !== 'all') {
-    words = words.filter(function(w) { return w.type === masterTypeFilter; });
-  }
+  // Preserve original index for Edit/Delete actions
+  var indexed = fullList.map(function(w, i) { return { item: w, origIdx: i }; });
 
   var q = (document.getElementById('wordSearchInput')?.value || '').toLowerCase().trim();
   if (q) {
-    words = words.filter(function(w) {
+    indexed = indexed.filter(function(entry) {
+      var w = entry.item;
       return (w.word||w.text||'').toLowerCase().includes(q) ||
              (w.type||'').toLowerCase().includes(q) ||
              (w.pos||'').toLowerCase().includes(q) ||
@@ -1396,69 +1642,154 @@ function renderWordsTable() {
     });
   }
 
+  var demoEntries = indexed.filter(function(e) { return e.item.type === 'demo' || e.item.is_demo; });
+  var realEntries = indexed.filter(function(e) { return !e.item.is_demo && (e.item.type === 'real' || e.item.realpseudo === 'real'); });
+  var pseudoEntries = indexed.filter(function(e) { return !e.item.is_demo && (e.item.type === 'pseudo' || e.item.realpseudo === 'pseudo'); });
+
+  // Update stats text
   var statsEl = document.getElementById('sessionStatsText');
   if (statsEl) {
-    if (isMaster) {
-      var totalReal = getMasterList().filter(function(w){return w.type==='real';}).length;
-      var totalPseudo = getMasterList().filter(function(w){return w.type==='pseudo';}).length;
-      statsEl.textContent = 'Showing ' + words.length + ' / 540 Master Words (' + totalReal + ' Real + ' + totalPseudo + ' Non-Words)';
+    var scopeLabel = isMaster ? 'Master Corpus' : ('Session ' + currentSession);
+    statsEl.textContent = scopeLabel + ': ' + realEntries.length + ' Real | ' + pseudoEntries.length + ' Non-Words';
+  }
+
+  // Practice Demo strip
+  var demoStrip = document.getElementById('demoWordsStrip');
+  if (demoStrip) {
+    if (!isMaster && demoEntries.length) {
+      demoStrip.style.display = 'flex';
+      demoStrip.innerHTML = '<strong style="color:#111111;">Practice Demo (' + demoEntries.length + '):</strong> ' +
+        demoEntries.map(function(e) {
+          var w = e.item;
+          var lbl = (w.realpseudo === 'real') ? 'Real' : 'Non-Word';
+          return '<span class="badge">' + '<span class="kannada-text" style="font-size:0.9rem;margin-right:0.35rem;">' + esc(w.word || '') + '</span>' + lbl + '</span>';
+        }).join(' ');
     } else {
-      var total = getSessionList(currentSession).length;
-      statsEl.textContent = 'Showing ' + words.length + ' / ' + total + ' words in Session ' + currentSession;
+      demoStrip.style.display = 'none';
     }
   }
 
-  if (!words.length) {
-    tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--text-muted);padding:1.5rem;">No words found matching criteria.</td></tr>';
-    return;
+  // Toggle Split vs Sequence containers
+  var splitContainer = document.getElementById('splitWordsContainer');
+  var realPanel = document.getElementById('realWordsPanel');
+  var pseudoPanel = document.getElementById('pseudoWordsPanel');
+  var seqContainer = document.getElementById('sequenceTableContainer');
+
+  if (wordViewMode === 'sequence') {
+    if (splitContainer) splitContainer.style.display = 'none';
+    if (seqContainer) seqContainer.style.display = 'block';
+  } else {
+    if (seqContainer) seqContainer.style.display = 'none';
+    if (splitContainer) {
+      splitContainer.style.display = 'grid';
+      splitContainer.style.gridTemplateColumns = (wordViewMode === 'split') ? '' : '1fr';
+    }
+    if (realPanel) realPanel.style.display = (wordViewMode === 'pseudo') ? 'none' : 'block';
+    if (pseudoPanel) pseudoPanel.style.display = (wordViewMode === 'real') ? 'none' : 'block';
   }
 
-  tbody.innerHTML = words.map(function(w, idx) {
-    var word = w.word || w.text || '';
-    var type = w.type || 'real';
-    var pos = (w.pos || 'noun').toLowerCase();
-    var rule = w.rule_logic || (type === 'real' ? 'Original Real Word' : 'Transformed Non-Word');
-    var src = w.source_word && w.source_word !== word ? w.source_word : '';
-    var meaning = w.meaning || w.english || '';
-
-    // Lexicality Badge
-    var lexBadge = type === 'real' 
-      ? '<span class="badge badge-blue">Real Word</span>' 
-      : (type === 'demo' ? '<span class="badge badge-green">Demo</span>' : '<span class="badge badge-yellow">Non-Word</span>');
-
-    // POS Badge
-    var posClass = 'badge-noun';
+  function formatPosBadge(posRaw) {
+    var pos = (posRaw || 'noun').toLowerCase();
     var posLabel = 'Noun';
-    if (pos === 'verb') { posClass = 'badge-verb'; posLabel = 'Verb'; }
-    else if (pos === 'adjective' || pos === 'adj') { posClass = 'badge-adj'; posLabel = 'Adjective'; }
-    else if (pos === 'adverb' || pos === 'adv') { posClass = 'badge-adv'; posLabel = 'Adverb'; }
-    var posBadge = '<span class="badge ' + posClass + '">' + posLabel + '</span>';
+    if (pos === 'verb') posLabel = 'Verb';
+    else if (pos === 'adjective' || pos === 'adj') posLabel = 'Adjective';
+    else if (pos === 'adverb' || pos === 'adv') posLabel = 'Adverb';
+    return '<span class="badge badge-noun">' + posLabel + '</span>';
+  }
 
-    // Key Badge
-    var keyBadge = (type === 'real' || w.expected_key === 'Right')
-      ? '<span class="badge badge-key-right">Right → (Blue)</span>'
-      : '<span class="badge badge-key-left">← Left (Red)</span>';
+  // 1. Render Real Words Table
+  var realCountBadge = document.getElementById('realWordsCountBadge');
+  if (realCountBadge) realCountBadge.textContent = realEntries.length + ' words';
+  var realTbody = document.getElementById('realWordsTableBody');
+  if (realTbody) {
+    if (!realEntries.length) {
+      realTbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:1.5rem;">No real words found.</td></tr>';
+    } else {
+      realTbody.innerHTML = realEntries.map(function(entry, i) {
+        var w = entry.item;
+        var origIdx = entry.origIdx;
+        var word = w.word || w.text || '';
+        var meaning = w.meaning || w.english || '—';
+        return '<tr>' +
+          '<td style="font-size:0.75rem;color:var(--text-muted);">' + (i + 1) + '</td>' +
+          '<td class="kannada-text" style="font-size:1.1rem;font-weight:700;">' + esc(word) + '</td>' +
+          '<td>' + formatPosBadge(w.pos) + '</td>' +
+          '<td style="font-size:0.8rem;color:var(--text-muted);">' + esc(meaning) + '</td>' +
+          '<td style="display:flex;gap:0.35rem;">' +
+            '<button class="btn btn-sm btn-secondary" onclick="openEditWord(' + origIdx + ')">Edit</button>' +
+            '<button class="btn btn-sm btn-danger" onclick="deleteWord(' + origIdx + ', \'' + esc(w.id || word) + '\', \'' + esc(String(w.session || currentSession)) + '\')">Del</button>' +
+          '</td></tr>';
+      }).join('');
+    }
+  }
 
-    // Trial label
-    var trialLabel = w.trial_number || (w.is_demo ? ('Demo ' + (idx + 1)) : String(idx + 1));
+  // 2. Render Non-Words Table
+  var pseudoCountBadge = document.getElementById('pseudoWordsCountBadge');
+  if (pseudoCountBadge) pseudoCountBadge.textContent = pseudoEntries.length + ' words';
+  var pseudoTbody = document.getElementById('pseudoWordsTableBody');
+  if (pseudoTbody) {
+    if (!pseudoEntries.length) {
+      pseudoTbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:1.5rem;">No non-words found.</td></tr>';
+    } else {
+      pseudoTbody.innerHTML = pseudoEntries.map(function(entry, i) {
+        var w = entry.item;
+        var origIdx = entry.origIdx;
+        var word = w.word || w.text || '';
+        var rule = w.rule_logic || 'Transformed Non-Word';
+        var src = w.source_word && w.source_word !== word ? w.source_word : '';
+        var ruleHtml = '<div style="font-size:0.78rem;font-weight:600;">' + esc(rule) + '</div>' +
+                       (src ? '<div style="font-size:0.72rem;color:var(--text-muted);">Source: <span class="kannada-text">' + esc(src) + '</span></div>' : '');
+        return '<tr>' +
+          '<td style="font-size:0.75rem;color:var(--text-muted);">' + (i + 1) + '</td>' +
+          '<td class="kannada-text" style="font-size:1.1rem;font-weight:700;">' + esc(word) + '</td>' +
+          '<td>' + formatPosBadge(w.pos) + '</td>' +
+          '<td>' + ruleHtml + '</td>' +
+          '<td style="display:flex;gap:0.35rem;">' +
+            '<button class="btn btn-sm btn-secondary" onclick="openEditWord(' + origIdx + ')">Edit</button>' +
+            '<button class="btn btn-sm btn-danger" onclick="deleteWord(' + origIdx + ', \'' + esc(w.id || word) + '\', \'' + esc(String(w.session || currentSession)) + '\')">Del</button>' +
+          '</td></tr>';
+      }).join('');
+    }
+  }
 
-    // Rule/Source html
-    var ruleHtml = '<div style="font-size:0.8rem;font-weight:500;">' + esc(rule) + '</div>' +
-                   (src ? '<div style="font-size:0.72rem;color:var(--text-muted);">Source: ' + esc(src) + '</div>' : '');
-
-    return '<tr>' +
-      '<td style="font-size:0.75rem;color:var(--text-muted)">' + esc(String(trialLabel)) + '</td>' +
-      '<td class="kannada-text" style="font-size:1.15rem;font-weight:600">' + esc(word) + '</td>' +
-      '<td>' + lexBadge + '</td>' +
-      '<td>' + posBadge + '</td>' +
-      '<td>' + ruleHtml + '</td>' +
-      '<td>' + keyBadge + '</td>' +
-      '<td style="font-size:0.8rem">' + esc(meaning || '—') + '</td>' +
-      '<td style="display:flex;gap:0.4rem">' +
-        '<button class="btn btn-sm" onclick="openEditWord(' + idx + ')">Edit</button>' +
-        '<button class="btn btn-sm" style="background:var(--danger);color:#fff" onclick="deleteWord(' + idx + ', \'' + esc(w.id || w.word || '') + '\', \'' + esc(String(w.session || currentSession)) + '\')">Delete</button>' +
-      '</td></tr>';
-  }).join('');
+  // 3. Render Combined Sequence Table (if in sequence view)
+  var tbody = document.getElementById('wordsTableBody');
+  if (tbody && wordViewMode === 'sequence') {
+    if (!indexed.length) {
+      tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--text-muted);padding:1.5rem;">No words found matching criteria.</td></tr>';
+      return;
+    }
+    tbody.innerHTML = indexed.map(function(entry, idx) {
+      var w = entry.item;
+      var origIdx = entry.origIdx;
+      var word = w.word || w.text || '';
+      var type = w.type || 'real';
+      var rule = w.rule_logic || (type === 'real' ? 'Original Real Word' : 'Transformed Non-Word');
+      var src = w.source_word && w.source_word !== word ? w.source_word : '';
+      var meaning = w.meaning || w.english || '';
+      var lexBadge = type === 'real'
+        ? '<span class="badge badge-real">Real Word</span>'
+        : (type === 'demo' ? '<span class="badge badge-demo">Demo</span>' : '<span class="badge badge-pseudo">Non-Word</span>');
+      var keyBadge = (type === 'real' || w.expected_key === 'Right')
+        ? '<span class="badge badge-key-right">Right &rarr;</span>'
+        : '<span class="badge badge-key-left">&larr; Left</span>';
+      var trialLabel = w.trial_number || (w.is_demo ? ('Demo ' + (idx + 1)) : String(idx + 1));
+      var ruleHtml = '<div style="font-size:0.78rem;font-weight:500;">' + esc(rule) + '</div>' +
+                     (src ? '<div style="font-size:0.72rem;color:var(--text-muted);">Source: ' + esc(src) + '</div>' : '');
+      return '<tr>' +
+        '<td style="font-size:0.75rem;color:var(--text-muted);">' + esc(String(trialLabel)) + '</td>' +
+        '<td class="kannada-text" style="font-size:1.1rem;font-weight:700;">' + esc(word) + '</td>' +
+        '<td>' + lexBadge + '</td>' +
+        '<td>' + formatPosBadge(w.pos) + '</td>' +
+        '<td>' + ruleHtml + '</td>' +
+        '<td>' + keyBadge + '</td>' +
+        '<td style="font-size:0.8rem;">' + esc(meaning || '—') + '</td>' +
+        '<td style="display:flex;gap:0.35rem;">' +
+          '<button class="btn btn-sm btn-secondary" onclick="openEditWord(' + origIdx + ')">Edit</button>' +
+          '<button class="btn btn-sm btn-danger" onclick="deleteWord(' + origIdx + ', \'' + esc(w.id || word) + '\', \'' + esc(String(w.session || currentSession)) + '\')">Del</button>' +
+        '</td></tr>';
+    }).join('');
+  }
 }
 
 function filterWordsTable() { renderWordsTable(); }
