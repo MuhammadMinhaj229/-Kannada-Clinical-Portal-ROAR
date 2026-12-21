@@ -841,26 +841,8 @@
           </div>
         </div>
 
-        <!-- COMBINED TRIAL SEQUENCE VIEW (Optional) -->
-        <div id="sequenceTableContainer" class="table-container" style="display: none;">
-          <table>
-            <thead>
-              <tr>
-                <th style="width: 60px;">Trial #</th>
-                <th>Kannada Word</th>
-                <th>Type</th>
-                <th>POS</th>
-                <th>Logic / Source</th>
-                <th>Expected Key</th>
-                <th>Meaning</th>
-                <th>Actions</th>
-              </tr>
-            </thead>
-            <tbody id="wordsTableBody">
-              <tr><td colspan="8" style="text-align: center; color: var(--text-muted);">Loading session words...</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <!-- COMBINED TRIAL SEQUENCE VIEW (Grouped by Session & Synced with Shuffle Pattern) -->
+        <div id="sequenceTableContainer" style="display: none;"></div>
       </div>
     </section>
 
@@ -1764,43 +1746,85 @@ function renderWordsTable() {
     }
   }
 
-  // 3. Render Combined Sequence Table (if in sequence view)
-  var tbody = document.getElementById('wordsTableBody');
-  if (tbody && wordViewMode === 'sequence') {
-    if (!indexed.length) {
-      tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--text-muted);padding:1.5rem;">No words found matching criteria.</td></tr>';
-      return;
-    }
-    tbody.innerHTML = indexed.map(function(entry, idx) {
-      var w = entry.item;
-      var origIdx = entry.origIdx;
-      var word = w.word || w.text || '';
-      var type = w.type || 'real';
-      var rule = w.rule_logic || (type === 'real' ? 'Original Real Word' : 'Transformed Non-Word');
-      var src = w.source_word && w.source_word !== word ? w.source_word : '';
-      var meaning = w.meaning || w.english || '';
-      var lexBadge = type === 'real'
-        ? '<span class="badge badge-real">Real Word</span>'
-        : (type === 'demo' ? '<span class="badge badge-demo">Demo</span>' : '<span class="badge badge-pseudo">Non-Word</span>');
-      var keyBadge = (type === 'real' || w.expected_key === 'Right')
-        ? '<span class="badge badge-key-right">Right &rarr;</span>'
-        : '<span class="badge badge-key-left">&larr; Left</span>';
-      var trialLabel = w.trial_number || (w.is_demo ? ('Demo ' + (idx + 1)) : String(idx + 1));
-      var ruleHtml = '<div style="font-size:0.78rem;font-weight:500;">' + esc(rule) + '</div>' +
-                     (src ? '<div style="font-size:0.72rem;color:var(--text-muted);">Source: ' + esc(src) + '</div>' : '');
-      return '<tr>' +
-        '<td style="font-size:0.75rem;color:var(--text-muted);">' + esc(String(trialLabel)) + '</td>' +
-        '<td class="kannada-text" style="font-size:1.1rem;font-weight:700;">' + esc(word) + '</td>' +
-        '<td>' + lexBadge + '</td>' +
-        '<td>' + formatPosBadge(w.pos) + '</td>' +
-        '<td>' + ruleHtml + '</td>' +
-        '<td>' + keyBadge + '</td>' +
-        '<td style="font-size:0.8rem;">' + esc(meaning || '—') + '</td>' +
-        '<td style="display:flex;gap:0.35rem;">' +
-          '<button class="btn btn-sm btn-secondary" onclick="openEditWord(' + origIdx + ')">Edit</button>' +
-          '<button class="btn btn-sm btn-danger" onclick="deleteWord(' + origIdx + ', \'' + esc(w.id || word) + '\', \'' + esc(String(w.session || currentSession)) + '\')">Del</button>' +
-        '</td></tr>';
+  // 3. Render Ordered Trial Sequence (Grouped by Session & Synced with Shuffle Pattern)
+  if (seqContainer && wordViewMode === 'sequence') {
+    var activePat = (getSettings().shufflePattern || 'constrained');
+    var patNames = {
+      alternating: 'Strict Alternating (1 Real : 1 Non-Word)',
+      constrained: 'Constrained Balanced (Max 2 in a Row)',
+      blocks: 'Block Clusters (5 Real : 5 Non-Word)',
+      random: 'Completely Random'
+    };
+    var patLabel = patNames[activePat] || activePat;
+    var sessionsToRender = isMaster ? ['1', '2', '3', '4', '5', '6'] : [String(currentSession)];
+
+    var htmlBlocks = sessionsToRender.map(function(sKey) {
+      var ses = rawSessionsData[sKey] || {};
+      var seqList = (ses.sequence && ses.sequence.length) ? ses.sequence : [];
+      if (q) {
+        seqList = seqList.filter(function(w) {
+          return (w.word||w.text||'').toLowerCase().includes(q) ||
+                 (w.type||w.realpseudo||'').toLowerCase().includes(q) ||
+                 (w.pos||'').toLowerCase().includes(q) ||
+                 (w.rule_logic||'').toLowerCase().includes(q) ||
+                 (w.source_word||'').toLowerCase().includes(q) ||
+                 (w.meaning||w.english||'').toLowerCase().includes(q);
+        });
+      }
+      var rowsHtml = !seqList.length
+        ? '<tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:1.25rem;">No trials matching filter.</td></tr>'
+        : seqList.map(function(w, idx) {
+            var word = w.word || w.text || '';
+            var type = (w.type || w.realpseudo || 'real');
+            var rule = w.rule_logic || (type === 'real' ? 'Original Real Word' : 'Transformed Non-Word');
+            var src = w.source_word && w.source_word !== word ? w.source_word : '';
+            var meaning = w.meaning || w.english || '';
+            var lexBadge = type === 'real'
+              ? '<span class="badge badge-real">Real Word</span>'
+              : '<span class="badge badge-pseudo">Non-Word</span>';
+            var keyBadge = type === 'real'
+              ? '<span class="badge badge-key-right">Right &rarr;</span>'
+              : '<span class="badge badge-key-left">&larr; Left</span>';
+            var trialNum = w.trial_number || (idx + 1);
+            var ruleHtml = '<div style="font-size:0.78rem;font-weight:500;">' + esc(rule) + '</div>' +
+                           (src ? '<div style="font-size:0.72rem;color:var(--text-muted);">Source: <span class="kannada-text">' + esc(src) + '</span></div>' : '');
+            return '<tr>' +
+              '<td style="font-size:0.75rem;font-weight:600;color:var(--text-muted);">#' + esc(String(trialNum)) + '</td>' +
+              '<td class="kannada-text" style="font-size:1.1rem;font-weight:700;">' + esc(word) + '</td>' +
+              '<td>' + lexBadge + '</td>' +
+              '<td>' + formatPosBadge(w.pos) + '</td>' +
+              '<td>' + ruleHtml + '</td>' +
+              '<td>' + keyBadge + '</td>' +
+              '<td style="font-size:0.8rem;color:var(--text-muted);">' + esc(meaning || '—') + '</td>' +
+            '</tr>';
+          }).join('');
+
+      return '<div class="word-panel" style="margin-bottom:1.25rem;">' +
+        '<div class="word-panel-header">' +
+          '<div style="display:flex;align-items:center;gap:0.5rem;">' +
+            '<div class="word-panel-title">Session ' + sKey + ' — Ordered Trial Sequence</div>' +
+            '<span class="word-panel-count">' + seqList.length + ' trials</span>' +
+          '</div>' +
+          '<span style="font-size:0.72rem;opacity:0.85;">Shuffle: ' + esc(patLabel) + '</span>' +
+        '</div>' +
+        '<div class="table-container">' +
+          '<table>' +
+            '<thead><tr>' +
+              '<th style="width:64px;">Trial #</th>' +
+              '<th>Kannada Word</th>' +
+              '<th>Type</th>' +
+              '<th>POS</th>' +
+              '<th>Logic / Source</th>' +
+              '<th>Expected Key</th>' +
+              '<th>Meaning</th>' +
+            '</tr></thead>' +
+            '<tbody>' + rowsHtml + '</tbody>' +
+          '</table>' +
+        '</div>' +
+      '</div>';
     }).join('');
+
+    seqContainer.innerHTML = htmlBlocks;
   }
 }
 
@@ -1896,38 +1920,99 @@ function deleteWord(idx, wordId, sesNum) {
   showToast('Word removed.', 'warning');
 }
 
-function rebuildSessionSequence(sesKey) {
+function rebuildSessionSequence(sesKey, patternOverride) {
   var ses = rawSessionsData[String(sesKey)];
   if (!ses) return;
+  var pattern = patternOverride || (getSettings().shufflePattern || 'constrained');
   var reals = (ses.real || []).slice();
   var pseudos = (ses.pseudo || []).slice();
   var seq = [];
   var rIdx = 0, pIdx = 0, trial = 1;
-  while (rIdx < reals.length || pIdx < pseudos.length) {
-    if (rIdx < reals.length) {
-      var rw = reals[rIdx++];
-      seq.push(Object.assign({}, rw, {
-        trial_number: trial++,
-        type: 'real',
-        realpseudo: 'real',
-        expected_key: 'Right',
-        arrow_color: 'Blue',
-        rule_logic: rw.rule_logic || 'Original Real Word'
-      }));
+
+  function makeReal(rw) {
+    return Object.assign({}, rw, {
+      trial_number: trial++,
+      type: 'real',
+      realpseudo: 'real',
+      expected_key: 'Right',
+      arrow_color: 'Blue',
+      rule_logic: rw.rule_logic || 'Original Real Word'
+    });
+  }
+  function makePseudo(pw) {
+    return Object.assign({}, pw, {
+      trial_number: trial++,
+      type: 'pseudo',
+      realpseudo: 'pseudo',
+      expected_key: 'Left',
+      arrow_color: 'Red',
+      rule_logic: pw.rule_logic || 'Transformed Non-Word'
+    });
+  }
+
+  if (pattern === 'alternating') {
+    while (rIdx < reals.length || pIdx < pseudos.length) {
+      if (rIdx < reals.length) seq.push(makeReal(reals[rIdx++]));
+      if (pIdx < pseudos.length) seq.push(makePseudo(pseudos[pIdx++]));
     }
-    if (pIdx < pseudos.length) {
-      var pw = pseudos[pIdx++];
-      seq.push(Object.assign({}, pw, {
-        trial_number: trial++,
-        type: 'pseudo',
-        realpseudo: 'pseudo',
-        expected_key: 'Left',
-        arrow_color: 'Red',
-        rule_logic: pw.rule_logic || 'Transformed Non-Word'
-      }));
+  } else if (pattern === 'blocks') {
+    while (rIdx < reals.length || pIdx < pseudos.length) {
+      for (var b = 0; b < 5 && rIdx < reals.length; b++) seq.push(makeReal(reals[rIdx++]));
+      for (var b2 = 0; b2 < 5 && pIdx < pseudos.length; b2++) seq.push(makePseudo(pseudos[pIdx++]));
+    }
+  } else if (pattern === 'random') {
+    var pool = [];
+    reals.forEach(function(rw) { pool.push({ kind: 'real', item: rw }); });
+    pseudos.forEach(function(pw) { pool.push({ kind: 'pseudo', item: pw }); });
+    for (var i = pool.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp;
+    }
+    pool.forEach(function(entry) {
+      seq.push(entry.kind === 'real' ? makeReal(entry.item) : makePseudo(entry.item));
+    });
+  } else {
+    // 'constrained': Max 2 in a row
+    var lastType = null, streak = 0;
+    while (rIdx < reals.length || pIdx < pseudos.length) {
+      var canR = rIdx < reals.length && (lastType !== 'real' || streak < 2);
+      var canP = pIdx < pseudos.length && (lastType !== 'pseudo' || streak < 2);
+      var pick;
+      if (canR && canP) {
+        var remR = reals.length - rIdx;
+        var remP = pseudos.length - pIdx;
+        pick = Math.random() < (remR / (remR + remP)) ? 'real' : 'pseudo';
+      } else if (canR) {
+        pick = 'real';
+      } else if (canP) {
+        pick = 'pseudo';
+      } else {
+        pick = (rIdx < reals.length) ? 'real' : 'pseudo';
+      }
+      if (pick === 'real') seq.push(makeReal(reals[rIdx++]));
+      else seq.push(makePseudo(pseudos[pIdx++]));
+      if (pick === lastType) streak++;
+      else { lastType = pick; streak = 1; }
     }
   }
+
   ses.sequence = seq;
+}
+
+function rebuildAllSessionsForPattern(pattern) {
+  function applyAll() {
+    [1, 2, 3, 4, 5, 6].forEach(function(s) { rebuildSessionSequence(String(s), pattern); });
+    LS.set('roarCustomSessionsData', rawSessionsData);
+    renderWordsTab();
+  }
+  if (rawSessionsData && rawSessionsData['1']) {
+    applyAll();
+  } else {
+    fetch('/sessions_data.json?v=' + Date.now())
+      .then(function(r) { return r.json(); })
+      .then(function(data) { rawSessionsData = data; applyAll(); })
+      .catch(function() {});
+  }
 }
 
 function parseCSVLine(line) {
@@ -2307,8 +2392,9 @@ function saveSettings(event) {
     shufflePattern:  pat
   };
   setSettings(s);
+  rebuildAllSessionsForPattern(pat);
   updateRosterMetrics();
-  showToast('Settings saved. Shuffle pattern set to ' + pat + '.');
+  showToast('Settings saved & Trial Sequences updated for ' + pat + ' pattern.');
 }
 
 function resetSettings() {
