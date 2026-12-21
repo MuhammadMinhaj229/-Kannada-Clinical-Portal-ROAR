@@ -779,12 +779,19 @@
         <div id="demoWordsStrip" class="demo-strip" style="display: none;"></div>
 
         <!-- SEPARATED REAL WORDS & NON-WORDS VIEW -->
+        <input type="file" id="realCsvUploadInput" accept=".csv,.xlsx,.xlsm,.xls" style="display:none;" onchange="handleDedicatedCsvUpload(event, 'real')">
+        <input type="file" id="pseudoCsvUploadInput" accept=".csv,.xlsx,.xlsm,.xls" style="display:none;" onchange="handleDedicatedCsvUpload(event, 'pseudo')">
         <div id="splitWordsContainer" class="split-word-grid">
           <!-- Real Words Panel -->
           <div class="word-panel" id="realWordsPanel">
             <div class="word-panel-header">
-              <div class="word-panel-title">Real Words (ನೈಜ ಪದಗಳು)</div>
-              <span class="word-panel-count" id="realWordsCountBadge">0</span>
+              <div style="display:flex;align-items:center;gap:0.5rem;">
+                <div class="word-panel-title">Real Words (ನೈಜ ಪದಗಳು)</div>
+                <span class="word-panel-count" id="realWordsCountBadge">0</span>
+              </div>
+              <button class="btn btn-sm" style="background:#ffffff;color:#111111;border-color:#ffffff;padding:0.25rem 0.6rem;font-size:0.72rem;" onclick="document.getElementById('realCsvUploadInput').click()" title="Replace complete Real Words list from a CSV or Excel file on your device">
+                Upload Real CSV
+              </button>
             </div>
             <div class="table-container">
               <table>
@@ -807,8 +814,13 @@
           <!-- Non-Words Panel -->
           <div class="word-panel" id="pseudoWordsPanel">
             <div class="word-panel-header outline">
-              <div class="word-panel-title">Non-Words (ಕೃತಕ ಪದಗಳು)</div>
-              <span class="word-panel-count" id="pseudoWordsCountBadge">0</span>
+              <div style="display:flex;align-items:center;gap:0.5rem;">
+                <div class="word-panel-title">Non-Words (ಕೃತಕ ಪದಗಳು)</div>
+                <span class="word-panel-count" id="pseudoWordsCountBadge">0</span>
+              </div>
+              <button class="btn btn-sm btn-primary" style="padding:0.25rem 0.6rem;font-size:0.72rem;" onclick="document.getElementById('pseudoCsvUploadInput').click()" title="Replace complete Non-Words list from a CSV or Excel file on your device">
+                Upload Non-Word CSV
+              </button>
             </div>
             <div class="table-container">
               <table>
@@ -1193,12 +1205,12 @@
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin: 0 auto 0.75rem; display: block; color: var(--text-muted);"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
           <div style="font-weight: 600; margin-bottom: 0.25rem;">Drop your Excel (.xlsx, .xlsm) or CSV file here</div>
           <div style="font-size: 0.75rem; color: var(--text-muted);">or click to browse your computer</div>
-          <input type="file" id="excelFileInput" accept=".xlsx,.xlsm,.xls,.csv" style="display: none;" onchange="handleExcelFileSelected(event)">
+          <input type="file" id="excelFileInput" accept=".xlsx,.xlsm,.xls,.csv" style="display: none;" onchange="handleExcelFile(event)">
         </div>
 
         <div id="excelPreviewSection" style="margin-top: 1rem; display: none;">
           <div style="font-size: 0.8125rem; font-weight: 600; margin-bottom: 0.5rem;" id="excelPreviewTitle">Parsed Words Preview:</div>
-          <div style="max-height: 180px; overflow-y: auto; border: 1px solid var(--card-border); border-radius: 6px; padding: 0.5rem; font-size: 0.75rem; background: #0b1120;" id="excelPreviewContent"></div>
+          <div style="max-height: 180px; overflow-y: auto; border: 1px solid var(--card-border); border-radius: 6px; padding: 0.5rem; font-size: 0.75rem; background: var(--surface);" id="excelPreviewContent"></div>
           <div style="margin-top: 1rem; display: flex; justify-content: flex-end; gap: 0.5rem;">
             <button class="btn btn-secondary" onclick="closeExcelModal()">Cancel</button>
             <button class="btn btn-success" onclick="commitExcelImport()">Commit Import to Session</button>
@@ -1856,6 +1868,7 @@ function handleWordSubmit(event) {
     showToast('Added new word to Session ' + sesNum + '.');
   }
 
+  rebuildSessionSequence(sesKey);
   LS.set('roarCustomSessionsData', rawSessionsData);
   closeWordModal();
   renderWordsTab();
@@ -1877,9 +1890,136 @@ function deleteWord(idx, wordId, sesNum) {
     if (rawSessionsData[sesKey].real && rawSessionsData[sesKey].real[idx]) rawSessionsData[sesKey].real.splice(idx, 1);
   }
 
+  rebuildSessionSequence(sesKey);
   LS.set('roarCustomSessionsData', rawSessionsData);
   renderWordsTab();
   showToast('Word removed.', 'warning');
+}
+
+function rebuildSessionSequence(sesKey) {
+  var ses = rawSessionsData[String(sesKey)];
+  if (!ses) return;
+  var reals = (ses.real || []).slice();
+  var pseudos = (ses.pseudo || []).slice();
+  var seq = [];
+  var rIdx = 0, pIdx = 0, trial = 1;
+  while (rIdx < reals.length || pIdx < pseudos.length) {
+    if (rIdx < reals.length) {
+      var rw = reals[rIdx++];
+      seq.push(Object.assign({}, rw, {
+        trial_number: trial++,
+        type: 'real',
+        realpseudo: 'real',
+        expected_key: 'Right',
+        arrow_color: 'Blue',
+        rule_logic: rw.rule_logic || 'Original Real Word'
+      }));
+    }
+    if (pIdx < pseudos.length) {
+      var pw = pseudos[pIdx++];
+      seq.push(Object.assign({}, pw, {
+        trial_number: trial++,
+        type: 'pseudo',
+        realpseudo: 'pseudo',
+        expected_key: 'Left',
+        arrow_color: 'Red',
+        rule_logic: pw.rule_logic || 'Transformed Non-Word'
+      }));
+    }
+  }
+  ses.sequence = seq;
+}
+
+function parseCSVLine(line) {
+  var out = [], cur = '', inQ = false;
+  for (var i = 0; i < line.length; i++) {
+    var ch = line[i];
+    if (ch === '"') {
+      if (inQ && line[i + 1] === '"') { cur += '"'; i++; }
+      else inQ = !inQ;
+    } else if (ch === ',' && !inQ) {
+      out.push(cur.trim()); cur = '';
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur.trim());
+  return out;
+}
+
+function handleDedicatedCsvUpload(event, targetType) {
+  var file = event.target.files[0];
+  event.target.value = '';
+  if (!file) return;
+  var reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      var rows = [];
+      if (file.name.toLowerCase().endsWith('.csv')) {
+        var text = e.target.result.replace(/^\uFEFF/, '');
+        var lines = text.split(/\r?\n/).filter(function(l) { return l.trim(); });
+        rows = lines.map(parseCSVLine);
+      } else {
+        var data = new Uint8Array(e.target.result);
+        var wb = XLSX.read(data, { type: 'array' });
+        var ws = wb.Sheets[wb.SheetNames[0]];
+        rows = XLSX.utils.sheet_to_json(ws, { header: 1 });
+      }
+      if (!rows.length) { showToast('Uploaded file is empty.', 'error'); return; }
+
+      var headers = (rows[0] || []).map(function(h) { return String(h || '').toLowerCase().trim(); });
+      var hasHeader = headers.some(function(h) {
+        return h.includes('word') || h.includes('nonword') || h.includes('stimulus') || h.includes('meaning') || h === 'pos';
+      });
+      var startIdx = hasHeader ? 1 : 0;
+      var wordCol = hasHeader ? headers.findIndex(function(h) { return h === 'word' || h === 'nonword' || h.includes('non-word') || h.includes('stimulus'); }) : 0;
+      if (wordCol < 0) wordCol = headers.findIndex(function(h) { return h.includes('word'); });
+      if (wordCol < 0) wordCol = 0;
+      var posCol = hasHeader ? headers.findIndex(function(h) { return h === 'pos' || h.includes('source_pos') || h.includes('part of speech'); }) : -1;
+      var meanCol = hasHeader ? headers.findIndex(function(h) { return h.includes('meaning') || h.includes('english'); }) : -1;
+      var ruleCol = hasHeader ? headers.findIndex(function(h) { return h.includes('rule') || h.includes('method') || h.includes('logic'); }) : -1;
+      var srcCol = hasHeader ? headers.findIndex(function(h) { return h.includes('source_word') || h === 'source'; }) : -1;
+      var sylCol = hasHeader ? headers.findIndex(function(h) { return h.includes('syllable') || h.includes('akshara_length'); }) : -1;
+
+      var parsed = [];
+      for (var r = startIdx; r < rows.length; r++) {
+        var row = rows[r] || [];
+        var wText = String(row[wordCol] || '').trim();
+        if (!wText) continue;
+        parsed.push({
+          word: wText,
+          type: targetType,
+          realpseudo: targetType,
+          pos: posCol >= 0 ? String(row[posCol] || 'noun').trim().toLowerCase() : 'noun',
+          meaning: meanCol >= 0 ? String(row[meanCol] || '').trim() : '',
+          rule_logic: ruleCol >= 0 ? String(row[ruleCol] || '').trim() : (targetType === 'real' ? 'Original Real Word' : 'Uploaded Non-Word'),
+          source_word: srcCol >= 0 ? String(row[srcCol] || '').trim() : '',
+          syllables: sylCol >= 0 ? (parseInt(row[sylCol], 10) || 2) : 2
+        });
+      }
+      if (!parsed.length) { showToast('No valid words found in file.', 'error'); return; }
+
+      // Replace complete list across all 6 sessions (evenly partitioned)
+      [1, 2, 3, 4, 5, 6].forEach(function(s) {
+        var k = String(s);
+        if (!rawSessionsData[k]) rawSessionsData[k] = { real: [], pseudo: [], demo: [], sequence: [] };
+        rawSessionsData[k][targetType] = [];
+      });
+      parsed.forEach(function(item, i) {
+        var k = String((i % 6) + 1);
+        rawSessionsData[k][targetType].push(item);
+      });
+      [1, 2, 3, 4, 5, 6].forEach(function(s) { rebuildSessionSequence(String(s)); });
+
+      LS.set('roarCustomSessionsData', rawSessionsData);
+      renderWordsTab();
+      showToast('Replaced all ' + (targetType === 'real' ? 'Real Words' : 'Non-Words') + ' with ' + parsed.length + ' items from ' + file.name + ' across Sessions 1–6.');
+    } catch (err) {
+      showToast('Failed to parse file: ' + err.message, 'error');
+    }
+  };
+  if (file.name.toLowerCase().endsWith('.csv')) reader.readAsText(file);
+  else reader.readAsArrayBuffer(file);
 }
 
 // Excel Import
@@ -1997,7 +2137,8 @@ function commitExcelImport() {
       rawSessionsData[s].pseudo.push({ id: 'N' + (i+1), word: w.word, meaning: w.meaning });
     });
 
-    showToast('Imported ' + pendingImport.length + ' words and partitioned across 6 sessions (45 real + 45 non-words each).');
+    [1, 2, 3, 4, 5, 6].forEach(function(s) { rebuildSessionSequence(String(s)); });
+    showToast('Imported ' + pendingImport.length + ' words and partitioned across 6 sessions.');
   } else {
     var k = String(target);
     if (!rawSessionsData[k]) rawSessionsData[k] = { real: [], pseudo: [], demo: [] };
@@ -2005,6 +2146,7 @@ function commitExcelImport() {
       if (w.type === 'pseudo') rawSessionsData[k].pseudo.push(w);
       else rawSessionsData[k].real.push(w);
     });
+    rebuildSessionSequence(k);
     showToast('Imported ' + pendingImport.length + ' words into Session ' + target + '.');
   }
 
