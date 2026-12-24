@@ -1422,9 +1422,9 @@ function deleteStudent(idx) {
 //  TAB 2 — Word Bank & Master Corpus Management
 // ================================================================
 function initWordsTab() {
-  if (localStorage.getItem('roarCorpusVersion') !== 'kn17') {
+  if (localStorage.getItem('roarCorpusVersion') !== 'kn18') {
     localStorage.removeItem('roarCustomSessionsData');
-    localStorage.setItem('roarCorpusVersion', 'kn17');
+    localStorage.setItem('roarCorpusVersion', 'kn18');
   }
   var stored = LS.get('roarCustomSessionsData', null);
   if (stored && stored['1'] && stored['1'].sequence) {
